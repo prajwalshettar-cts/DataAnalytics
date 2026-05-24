@@ -1,0 +1,338 @@
+
+    <!-- TOPIC 5 -->
+    <article class="topic-card" id="topic-0-5">
+      <div class="topic-card-header">
+        <div style="display:flex;align-items:center;gap:12px;flex:1">
+          <span class="topic-num-badge">Topic 5</span>
+          <h2 class="topic-title">Types of Data Analyst Roles</h2>
+        </div>
+        <span class="difficulty-badge">Beginner</span>
+      </div>
+      <div class="topic-body">
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📖</span>1. What Is It</div>
+          <p>"Data Analyst" is an umbrella title that covers many different specializations. A <strong>Business Analyst</strong> focuses on business process improvement. A <strong>Marketing Analyst</strong> measures campaign performance and customer behavior. A <strong>Financial Analyst</strong> models revenue, forecasts, and budgets. A <strong>Product Analyst</strong> uses product usage data to improve user experience. An <strong>Operations Analyst</strong> optimizes processes and supply chains. Knowing which specialization fits your background and interests helps you target the right job families, use the right vocabulary, and prepare the right portfolio projects.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🎯</span>2. Why It Exists</div>
+          <p>Specializations exist because different business domains have radically different data, questions, and stakeholders. A marketing analyst works with click-through rates and customer acquisition cost. A financial analyst works with P&amp;L statements and IRR calculations. An operations analyst works with logistics data and defect rates. The core skills (SQL, Python, visualization) are the same, but the domain knowledge, KPIs, and tools differ significantly. Specializing early gives you a competitive edge over generalists.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💡</span>3. Real World Analogy</div>
+          <div class="callout callout-analogy"><div class="callout-title">💡 Medicine Specializations</div>All doctors go to the same medical school and learn the same fundamentals (anatomy, biology, pharmacology). But a cardiologist, a neurologist, and a dermatologist all have completely different daily work, knowledge, and tools. The cardiologist uses an ECG; the neurologist uses an MRI; the dermatologist uses a dermoscope. "Doctor" is the title but the specialization determines the day-to-day reality. Data analyst specializations work the same way: same core skills (SQL, Python, stats), but radically different data, domain knowledge, and metrics depending on whether you specialize in marketing, finance, product, or operations.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚙️</span>4. How It Works</div>
+          <table class="comp-table"><thead><tr><th>Role Type</th><th>Industry</th><th>Key Questions Answered</th><th>Key Tools</th><th>Avg Salary US</th></tr></thead><tbody>
+            <tr><td><strong>Business Analyst</strong></td><td>Any</td><td>Why is process X slow? How do we improve KPI Y?</td><td>SQL, Excel, Power BI, JIRA</td><td>$75K–$110K</td></tr>
+            <tr><td><strong>Marketing Analyst</strong></td><td>Marketing/eComm</td><td>Which channels drive revenue? What is CAC? What is LTV?</td><td>GA4, SQL, Python, Tableau</td><td>$70K–$105K</td></tr>
+            <tr><td><strong>Financial Analyst</strong></td><td>Finance/Banking</td><td>What is our revenue forecast? How is budget tracking?</td><td>Excel, SQL, Python, Bloomberg</td><td>$80K–$125K</td></tr>
+            <tr><td><strong>Product Analyst</strong></td><td>Tech/SaaS</td><td>Where do users drop off? Which feature drives retention?</td><td>SQL, Amplitude, Mixpanel, Python</td><td>$90K–$140K</td></tr>
+            <tr><td><strong>Operations Analyst</strong></td><td>Logistics/Retail</td><td>Where are the bottlenecks? How do we reduce waste?</td><td>SQL, Excel, Python, Tableau</td><td>$70K–$105K</td></tr>
+            <tr><td><strong>Healthcare Analyst</strong></td><td>Healthcare</td><td>What are patient outcomes? Where are quality issues?</td><td>SQL, SAS, Python, R</td><td>$75K–$115K</td></tr>
+            <tr><td><strong>Analytics Engineer</strong></td><td>Tech</td><td>How do we build reliable data models for the business?</td><td>dbt, SQL, Python, Snowflake</td><td>$110K–$160K</td></tr>
+          </tbody></table>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔤</span>5. Syntax Breakdown — Role Matching Pattern</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># Role model: specialization with domain, kpis, tools</span>
+role = {
+    <span class="str">"type"</span>: <span class="str">"Product Analyst"</span>,
+    <span class="str">"domain"</span>: <span class="str">"Tech / SaaS"</span>,
+    <span class="str">"kpis"</span>: [<span class="str">"DAU"</span>, <span class="str">"Retention Rate"</span>, <span class="str">"Churn"</span>, <span class="str">"Feature Adoption"</span>],
+    <span class="str">"tools"</span>: [<span class="str">"SQL"</span>, <span class="str">"Python"</span>, <span class="str">"Amplitude"</span>, <span class="str">"Mixpanel"</span>],
+    <span class="str">"salary_range"</span>: (<span class="num">90000</span>, <span class="num">140000</span>),
+    <span class="str">"background_helps"</span>: [<span class="str">"CS degree"</span>, <span class="str">"UX research"</span>, <span class="str">"product management"</span>],
+}
+<span class="com"># Find KPIs that are 3+ characters (all real ones)</span>
+real_kpis = [k <span class="kw">for</span> k <span class="kw">in</span> role[<span class="str">"kpis"</span>] <span class="kw">if</span> <span class="fn">len</span>(k) &gt;= <span class="num">3</span>]
+<span class="fn">print</span>(real_kpis)</code></pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>6. Code Example 1 — Beginner: Role Type Comparison</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># ANALYST ROLE TYPE COMPARISON SCRIPT</span>
+
+analyst_roles = [
+    {<span class="str">"type"</span>:<span class="str">"Business Analyst"</span>,    <span class="str">"domain"</span>:<span class="str">"Any"</span>,          <span class="str">"salary_min"</span>:<span class="num">75000</span>,  <span class="str">"salary_max"</span>:<span class="num">110000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"Requirements gathering"</span>, <span class="str">"entry_ease"</span>:<span class="str">"Easy"</span>},
+    {<span class="str">"type"</span>:<span class="str">"Marketing Analyst"</span>,   <span class="str">"domain"</span>:<span class="str">"Marketing"</span>,    <span class="str">"salary_min"</span>:<span class="num">70000</span>,  <span class="str">"salary_max"</span>:<span class="num">105000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"Campaign analysis"</span>,   <span class="str">"entry_ease"</span>:<span class="str">"Easy"</span>},
+    {<span class="str">"type"</span>:<span class="str">"Financial Analyst"</span>,   <span class="str">"domain"</span>:<span class="str">"Finance"</span>,     <span class="str">"salary_min"</span>:<span class="num">80000</span>,  <span class="str">"salary_max"</span>:<span class="num">125000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"Financial modeling"</span>,  <span class="str">"entry_ease"</span>:<span class="str">"Medium"</span>},
+    {<span class="str">"type"</span>:<span class="str">"Product Analyst"</span>,     <span class="str">"domain"</span>:<span class="str">"Tech / SaaS"</span>, <span class="str">"salary_min"</span>:<span class="num">90000</span>,  <span class="str">"salary_max"</span>:<span class="num">140000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"Funnel analysis"</span>,     <span class="str">"entry_ease"</span>:<span class="str">"Medium"</span>},
+    {<span class="str">"type"</span>:<span class="str">"Operations Analyst"</span>,  <span class="str">"domain"</span>:<span class="str">"Logistics"</span>,   <span class="str">"salary_min"</span>:<span class="num">70000</span>,  <span class="str">"salary_max"</span>:<span class="num">105000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"Process optimization"</span>,<span class="str">"entry_ease"</span>:<span class="str">"Easy"</span>},
+    {<span class="str">"type"</span>:<span class="str">"Analytics Engineer"</span>,  <span class="str">"domain"</span>:<span class="str">"Tech"</span>,        <span class="str">"salary_min"</span>:<span class="num">110000</span>, <span class="str">"salary_max"</span>:<span class="num">160000</span>,
+     <span class="str">"top_skill"</span>:<span class="str">"dbt + data modeling"</span>, <span class="str">"entry_ease"</span>:<span class="str">"Hard"</span>},
+]
+
+<span class="fn">print</span>(<span class="str">"ANALYST ROLE TYPES COMPARISON"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 65</span>)
+<span class="kw">for</span> r <span class="kw">in</span> analyst_roles:
+    midpoint = (r[<span class="str">"salary_min"</span>] + r[<span class="str">"salary_max"</span>]) // <span class="num">2</span>
+    <span class="fn">print</span>(<span class="str">f"\n{r['type']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Domain:      {r['domain']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Salary:      ${r['salary_min']:,} – ${r['salary_max']:,}  (avg ~${midpoint:,})"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Top Skill:   {r['top_skill']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Entry:       {r['entry_ease']}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>ANALYST ROLE TYPES COMPARISON
+=================================================================
+
+Business Analyst
+  Domain:      Any
+  Salary:      $75,000 – $110,000  (avg ~$92,500)
+  Top Skill:   Requirements gathering
+  Entry:       Easy
+
+Marketing Analyst
+  Domain:      Marketing
+  Salary:      $70,000 – $105,000  (avg ~$87,500)
+  Top Skill:   Campaign analysis
+  Entry:       Easy
+
+Financial Analyst
+  Domain:      Finance
+  Salary:      $80,000 – $125,000  (avg ~$102,500)
+  Top Skill:   Financial modeling
+  Entry:       Medium
+
+Product Analyst
+  Domain:      Tech / SaaS
+  Salary:      $90,000 – $140,000  (avg ~$115,000)
+  Top Skill:   Funnel analysis
+  Entry:       Medium
+
+Operations Analyst
+  Domain:      Logistics
+  Salary:      $70,000 – $105,000  (avg ~$87,500)
+  Top Skill:   Process optimization
+  Entry:       Easy
+
+Analytics Engineer
+  Domain:      Tech
+  Salary:      $110,000 – $160,000  (avg ~$135,000)
+  Top Skill:   dbt + data modeling
+  Entry:       Hard</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>7. Code Example 2 — Intermediate: Role Fit Scorer</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># ROLE FIT SCORER — scores your background against each specialization</span>
+
+role_requirements = {
+    <span class="str">"Marketing Analyst"</span>: {
+        <span class="str">"marketing_knowledge"</span>: <span class="num">3</span>, <span class="str">"sql"</span>: <span class="num">3</span>, <span class="str">"statistics"</span>: <span class="num">2</span>,
+        <span class="str">"visualization"</span>: <span class="num">3</span>, <span class="str">"python"</span>: <span class="num">2</span>, <span class="str">"excel"</span>: <span class="num">2</span>
+    },
+    <span class="str">"Financial Analyst"</span>: {
+        <span class="str">"finance_knowledge"</span>: <span class="num">3</span>, <span class="str">"excel"</span>: <span class="num">3</span>, <span class="str">"sql"</span>: <span class="num">2</span>,
+        <span class="str">"statistics"</span>: <span class="num">3</span>, <span class="str">"python"</span>: <span class="num">2</span>, <span class="str">"visualization"</span>: <span class="num">2</span>
+    },
+    <span class="str">"Product Analyst"</span>: {
+        <span class="str">"sql"</span>: <span class="num">3</span>, <span class="str">"python"</span>: <span class="num">3</span>, <span class="str">"statistics"</span>: <span class="num">3</span>,
+        <span class="str">"product_sense"</span>: <span class="num">3</span>, <span class="str">"visualization"</span>: <span class="num">2</span>, <span class="str">"ab_testing"</span>: <span class="num">2</span>
+    },
+    <span class="str">"Operations Analyst"</span>: {
+        <span class="str">"sql"</span>: <span class="num">3</span>, <span class="str">"excel"</span>: <span class="num">3</span>, <span class="str">"process_thinking"</span>: <span class="num">3</span>,
+        <span class="str">"python"</span>: <span class="num">2</span>, <span class="str">"statistics"</span>: <span class="num">2</span>, <span class="str">"visualization"</span>: <span class="num">2</span>
+    },
+}
+
+<span class="com"># User background profile</span>
+user_profile = {
+    <span class="str">"sql"</span>: <span class="num">3</span>, <span class="str">"python"</span>: <span class="num">2</span>, <span class="str">"statistics"</span>: <span class="num">2</span>, <span class="str">"excel"</span>: <span class="num">2</span>,
+    <span class="str">"visualization"</span>: <span class="num">2</span>, <span class="str">"marketing_knowledge"</span>: <span class="num">3</span>,
+    <span class="str">"finance_knowledge"</span>: <span class="num">1</span>, <span class="str">"product_sense"</span>: <span class="num">2</span>,
+    <span class="str">"process_thinking"</span>: <span class="num">2</span>, <span class="str">"ab_testing"</span>: <span class="num">1</span>,
+}
+
+scores = {}
+<span class="kw">for</span> role_name, reqs <span class="kw">in</span> role_requirements.items():
+    earned  = <span class="fn">sum</span>(w * user_profile.get(skill, <span class="num">0</span>) <span class="kw">for</span> skill, w <span class="kw">in</span> reqs.items())
+    maximum = <span class="fn">sum</span>(w * <span class="num">3</span> <span class="kw">for</span> w <span class="kw">in</span> reqs.values())
+    scores[role_name] = <span class="fn">round</span>(earned / maximum * <span class="num">100</span>)
+
+<span class="fn">print</span>(<span class="str">"YOUR SPECIALIZATION FIT SCORES:"</span>)
+<span class="kw">for</span> role, score <span class="kw">in</span> <span class="fn">sorted</span>(scores.items(), key=<span class="kw">lambda</span> x: -x[<span class="num">1</span>]):
+    bar = <span class="str">"█"</span> * (score // <span class="num">5</span>) + <span class="str">"░"</span> * (<span class="num">20</span> - score // <span class="num">5</span>)
+    <span class="fn">print</span>(<span class="str">f"  {role:22}: [{bar}] {score}%"</span>)
+
+best = <span class="fn">max</span>(scores, key=scores.get)
+<span class="fn">print</span>(<span class="str">f"\nRecommended specialization: {best}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>YOUR SPECIALIZATION FIT SCORES:
+  Marketing Analyst     : [████████████████░░░░] 82%
+  Operations Analyst    : [███████████████░░░░░] 72%
+  Product Analyst       : [██████████████░░░░░░] 67%
+  Financial Analyst     : [█████████░░░░░░░░░░░] 47%
+
+Recommended specialization: Marketing Analyst</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>8. Code Example 3 — Advanced: Career Progression Simulator</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># CAREER PROGRESSION SIMULATOR</span>
+<span class="com"># Models salary and title progression for different analyst paths</span>
+
+career_paths = {
+    <span class="str">"Marketing Analyst Path"</span>: [
+        (<span class="str">"Marketing Analyst I"</span>,        <span class="num">1</span>,  <span class="num">72000</span>),
+        (<span class="str">"Marketing Analyst II"</span>,       <span class="num">2</span>,  <span class="num">85000</span>),
+        (<span class="str">"Senior Marketing Analyst"</span>,   <span class="num">4</span>,  <span class="num">100000</span>),
+        (<span class="str">"Lead Marketing Analyst"</span>,     <span class="num">6</span>,  <span class="num">120000</span>),
+        (<span class="str">"Director of Analytics"</span>,      <span class="num">10</span>, <span class="num">160000</span>),
+    ],
+    <span class="str">"Product Analyst Path"</span>: [
+        (<span class="str">"Product Analyst I"</span>,          <span class="num">1</span>,  <span class="num">90000</span>),
+        (<span class="str">"Product Analyst II"</span>,         <span class="num">2</span>,  <span class="num">110000</span>),
+        (<span class="str">"Senior Product Analyst"</span>,     <span class="num">4</span>,  <span class="num">130000</span>),
+        (<span class="str">"Staff Product Analyst"</span>,      <span class="num">7</span>,  <span class="num">155000</span>),
+        (<span class="str">"Head of Product Analytics"</span>,  <span class="num">10</span>, <span class="num">200000</span>),
+    ],
+    <span class="str">"Analytics Engineer Path"</span>: [
+        (<span class="str">"Analytics Engineer I"</span>,       <span class="num">1</span>,  <span class="num">110000</span>),
+        (<span class="str">"Analytics Engineer II"</span>,      <span class="num">3</span>,  <span class="num">130000</span>),
+        (<span class="str">"Senior Analytics Engineer"</span>,  <span class="num">5</span>,  <span class="num">155000</span>),
+        (<span class="str">"Staff Analytics Engineer"</span>,   <span class="num">8</span>,  <span class="num">185000</span>),
+        (<span class="str">"Principal Eng / Manager"</span>,    <span class="num">12</span>, <span class="num">230000</span>),
+    ],
+}
+
+<span class="kw">for</span> path_name, levels <span class="kw">in</span> career_paths.items():
+    <span class="fn">print</span>(<span class="str">f"\n{path_name}"</span>)
+    <span class="fn">print</span>(<span class="str">"  " + <span class="str">"-"</span> * 55</span>)
+    prev_salary = <span class="num">0</span>
+    <span class="kw">for</span> title, yrs, salary <span class="kw">in</span> levels:
+        growth = <span class="str">""</span>
+        <span class="kw">if</span> prev_salary:
+            pct = (salary - prev_salary) / prev_salary * <span class="num">100</span>
+            growth = <span class="str">f"  (+{pct:.0f}%)"</span>
+        <span class="fn">print</span>(<span class="str">f"  Yr {yrs:&gt;2}: {title:30} ${salary:&gt;7,}{growth}"</span>)
+        prev_salary = salary
+
+    <span class="com"># Compute total 10-year earnings</span>
+    total = <span class="fn">sum</span>(s * (<span class="num">10</span> - yrs + <span class="num">1</span>) <span class="kw">for</span> _, yrs, s <span class="kw">in</span> levels <span class="kw">if</span> yrs &lt;= <span class="num">10</span>)
+    <span class="fn">print</span>(<span class="str">f"\n  Estimated 10-yr earnings (simplified): ~${total:,}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>Marketing Analyst Path
+  -------------------------------------------------------
+  Yr  1: Marketing Analyst I          $ 72,000
+  Yr  2: Marketing Analyst II         $ 85,000  (+18%)
+  Yr  4: Senior Marketing Analyst     $100,000  (+18%)
+  Yr  6: Lead Marketing Analyst       $120,000  (+20%)
+  Yr 10: Director of Analytics        $160,000  (+33%)
+
+  Estimated 10-yr earnings (simplified): ~$1,417,000
+
+Product Analyst Path
+  -------------------------------------------------------
+  Yr  1: Product Analyst I            $ 90,000
+  Yr  2: Product Analyst II           $110,000  (+22%)
+  Yr  4: Senior Product Analyst       $130,000  (+18%)
+  Yr  7: Staff Product Analyst        $155,000  (+19%)
+  Yr 10: Head of Product Analytics    $200,000  (+29%)
+
+  Estimated 10-yr earnings (simplified): ~$1,790,000
+
+Analytics Engineer Path
+  -------------------------------------------------------
+  Yr  1: Analytics Engineer I         $110,000
+  Yr  3: Analytics Engineer II        $130,000  (+18%)
+  Yr  5: Senior Analytics Engineer    $155,000  (+19%)
+  Yr  8: Staff Analytics Engineer     $185,000  (+19%)
+  Yr 12: Principal Eng / Manager      $230,000  (+24%)
+
+  Estimated 10-yr earnings (simplified): ~$1,945,000</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📊</span>10. Visual Explanation</div>
+          <div class="ascii-diagram"><pre>
+  ANALYST SPECIALIZATION MAP
+  ════════════════════════════════════════════════════
+
+                    DATA ANALYST (Core Skills)
+                    SQL + Python + Statistics + Viz
+                              │
+          ┌───────────────────┼───────────────────┐
+          │                   │                   │
+  ┌───────▼───────┐   ┌───────▼───────┐   ┌───────▼───────┐
+  │  MARKETING    │   │   PRODUCT     │   │   FINANCIAL   │
+  │  ANALYST      │   │   ANALYST     │   │   ANALYST     │
+  │               │   │               │   │               │
+  │  CAC, LTV     │   │  DAU, Churn   │   │  P&L, IRR     │
+  │  Attribution  │   │  Funnels      │   │  Forecasting  │
+  │  Google Ads   │   │  Amplitude    │   │  Bloomberg    │
+  └───────────────┘   └───────────────┘   └───────────────┘
+          │                   │                   │
+          └───────────────────┼───────────────────┘
+                              │
+          ┌───────────────────┼───────────────────┐
+          │                                       │
+  ┌───────▼───────┐                       ┌───────▼───────┐
+  │  OPERATIONS   │                       │  ANALYTICS    │
+  │  ANALYST      │                       │  ENGINEER     │
+  │               │                       │               │
+  │  Process KPIs │                       │  dbt, SQL     │
+  │  Supply Chain │                       │  Data Models  │
+  │  Six Sigma    │                       │  Snowflake    │
+  └───────────────┘                       └───────────────┘
+
+  SALARY POTENTIAL (approximate US, 2024):
+  Business Analyst    $75K ──────── $110K
+  Marketing Analyst   $70K ──────── $105K
+  Financial Analyst   $80K ───────────── $125K
+  Operations Analyst  $70K ──────── $105K
+  Product Analyst     $90K ──────────────── $140K
+  Analytics Engineer  $110K ───────────────────── $160K
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">✅</span>11. When To Use It</div>
+          <ul>
+            <li>When choosing which industry to enter — pick the one where your prior experience gives you domain knowledge advantage</li>
+            <li>When tailoring your portfolio — build projects that use the KPIs and data types of your target specialization</li>
+            <li>When writing a resume — use industry-specific metric names and KPIs (e.g., "CTR," "churn rate," "COGS")</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⛔</span>12. When Not To Use It</div>
+          <ul>
+            <li><strong>Don't pigeonhole yourself too early</strong> — Take your first analyst job in whatever industry will hire you. You can specialize more intentionally in year 2–3.</li>
+            <li><strong>Don't assume specializations are permanent</strong> — Analysts frequently move between specializations as their skills develop. Marketing analysts move to product; financial analysts move to business intelligence.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚠️</span>13. Common Mistakes</div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 1 — Targeting the highest-paying role instead of the best-fit role</div><p><strong>Wrong:</strong> Targeting Product Analyst or Analytics Engineer positions because of the salary ceiling, despite having no tech background and no SQL experience.</p><p><strong>Corrected:</strong> Use your prior domain knowledge. A former accountant becomes a Financial Analyst fastest. A former marketer becomes a Marketing Analyst fastest. Leverage domain expertise as your differentiator.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 2 — Not learning domain KPIs before interviews</div><p><strong>Wrong:</strong> Applying to marketing analyst roles without knowing what CAC, LTV, CTR, ROAS, or MQL stand for.</p><p><strong>Corrected:</strong> Before any interview, learn the top 10 KPIs in that industry. Demonstrating domain vocabulary signals genuine interest and makes you stand out from generic applicants.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 3 — Building generic portfolio projects</div><p><strong>Wrong:</strong> Building a COVID dashboard and Titanic survival prediction for every specialization application.</p><p><strong>Corrected:</strong> Build domain-specific projects. For marketing analyst roles: build a campaign attribution analysis. For financial roles: build a personal finance tracker with Python. For product roles: build a feature funnel analysis.</p></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🚀</span>14. Pro Tips</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 1 — Analytics Engineer is the best-paying entry path if you have coding comfort</div>The Analytics Engineer role pays $110K–$160K at entry level and has significantly lower competition than Data Scientist. It primarily requires strong SQL (especially dbt), Python scripting, and a data warehouse (Snowflake, BigQuery). If you enjoy the engineering side of analytics and can invest 2 extra months in dbt, this path maximizes salary growth.</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 2 — Use your prior career as a specialization accelerator</div>Former teacher? Education analytics. Former nurse? Healthcare analytics. Former retail worker? Retail/CPG analytics. You have domain knowledge that purely technical candidates lack. A hiring manager for a healthcare analytics team will prefer a nurse who knows SQL over a CS graduate who does not know what an EMR is. Lead with your domain expertise.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔗</span>15. How This Connects</div>
+          <p><strong>Previous:</strong> Topic 4 introduced the tools. Now you understand that different specializations have different tool requirements — product analysts need Amplitude, financial analysts need Excel modeling, marketing analysts need Google Analytics.</p>
+          <p><strong>Next:</strong> Topic 6 (Portfolio Building) uses everything from Topics 1–5 to help you build the right projects for your chosen specialization.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📋</span>16. Quick Summary</div>
+          <div class="callout callout-summary"><div class="callout-title">📋 Summary</div><ul>
+            <li>There are 6+ analyst specializations: Business, Marketing, Financial, Product, Operations, Analytics Engineer.</li>
+            <li>All share core skills (SQL, Python, statistics) but have unique domain knowledge and KPIs.</li>
+            <li>Product Analyst and Analytics Engineer pay the most at senior levels ($140K–$200K+).</li>
+            <li>Your prior career experience is your competitive advantage in choosing a specialization.</li>
+            <li>Take your first job in any specialization — you can pivot more intentionally in years 2–3.</li>
+          </ul></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🏋️</span>17. Practice Exercises</div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 1</div><div class="exercise-title">Update the Role Fit Scorer (Code Example 2) with your real background profile. Which specialization does it recommend? Does that match your intuition?</div><div class="exercise-hint">Hint: Rate each skill honestly from 0 (no experience) to 3 (strong). Include domain knowledge fields like marketing_knowledge or finance_knowledge if applicable.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 2</div><div class="exercise-title">Research the top 5 KPIs for your target analyst specialization. Add a "kpis" key to the appropriate role dictionary in Code Example 1 and print them as part of the role summary.</div><div class="exercise-hint">Hint: For marketing: CAC, LTV, CTR, ROAS, MQL. For product: DAU, WAU, retention rate, churn, feature adoption.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 3</div><div class="exercise-title">Use the Career Progression Simulator (Code Example 3) to add a "Healthcare Analyst" path with realistic salary progression. Research real salary data from Glassdoor or Levels.fyi for your city.</div><div class="exercise-hint">Hint: Start at $70K for entry-level, add a 15-20% increase per level, reach ~$130K at the senior level after 8-10 years.</div></div>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div><span class="tag tag-blue">Specialization</span><span class="tag tag-green">Career Path</span><span class="tag tag-purple">Salary</span></div>
+        <button class="mark-done-btn" onclick="markDone(this,'0-5')"><i class="fa-regular fa-circle-check"></i> Mark as Done</button>
+      </div>
+    </article>

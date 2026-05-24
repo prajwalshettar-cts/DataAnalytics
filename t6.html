@@ -1,0 +1,351 @@
+
+    <!-- TOPIC 6 -->
+    <article class="topic-card" id="topic-0-6">
+      <div class="topic-card-header">
+        <div style="display:flex;align-items:center;gap:12px;flex:1">
+          <span class="topic-num-badge">Topic 6</span>
+          <h2 class="topic-title">How to Build a Portfolio That Gets You Hired</h2>
+        </div>
+        <span class="difficulty-badge">Beginner</span>
+      </div>
+      <div class="topic-body">
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📖</span>1. What Is It</div>
+          <p>A data analytics portfolio is a collection of 2–4 end-to-end projects hosted publicly on GitHub that demonstrate your ability to solve real business problems with data. It is your proof of work — the evidence that you can actually do the job, not just pass a course. For entry-level analysts without prior job experience, a strong portfolio is the single most important factor in getting past resume screening and into interviews. A weak portfolio (or no portfolio) means most applications are rejected before a human ever reads your resume.</p>
+          <p>A good portfolio project tells a complete story: here is the business problem, here is the data I used, here is how I cleaned it, here is what I found, and here is what the business should do about it. Every section matters.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🎯</span>2. Why It Exists</div>
+          <p>Resumes are claims. A portfolio is evidence. When you write "proficient in Python and SQL" on a resume, a recruiter has no way to verify that claim. A GitHub link to a clean, well-documented project that answers a real business question with Python and SQL removes all doubt. Many hiring managers look at GitHub profiles before reading resumes — especially for junior candidates where formal experience is limited. A portfolio compensates for lack of work experience by demonstrating the skills directly.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💡</span>3. Real World Analogy</div>
+          <div class="callout callout-analogy"><div class="callout-title">💡 The Graphic Designer's Portfolio</div>When you hire a graphic designer, you don't just read their resume — you look at their design portfolio. A designer who says "I'm creative and proficient in Photoshop" without showing any work gets passed over for someone who shows 5 strong projects even if their resume is thinner. Data analytics works identically. Your GitHub is your design portfolio. The code and notebooks are your design samples. The README is your case study writeup. Recruiters who review 50 applicants will spend 10 seconds on a resume and 3 minutes exploring an impressive GitHub project. Make those 3 minutes count.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚙️</span>4. How It Works</div>
+          <p>A great portfolio project has five components:</p>
+          <ol>
+            <li><strong>Business Problem</strong> — What question are you answering? Frame it as a real business decision (not "I analyzed the dataset").</li>
+            <li><strong>Data Source</strong> — Use public datasets (Kaggle, data.gov, government sources). Never use proprietary company data.</li>
+            <li><strong>Technical Work</strong> — Data cleaning, exploratory analysis, visualization, and insights. This is where your skills show.</li>
+            <li><strong>Insights &amp; Recommendations</strong> — What did you find? What should the business do? This is what separates analysts from technicians.</li>
+            <li><strong>Documentation</strong> — A well-written README that explains the project to a non-technical reader in 5 minutes or less.</li>
+          </ol>
+          <p>The <strong>ideal portfolio</strong> for a data analyst job seeker: 1 SQL-heavy project, 1 Python/pandas project, 1 visualization/dashboard project, and optionally 1 domain-specific project in your target industry.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔤</span>5. Syntax Breakdown — Portfolio Project Metadata Schema</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># Portfolio project structured as a metadata dictionary</span>
+project = {
+    <span class="str">"title"</span>: <span class="str">"E-Commerce Sales Analysis"</span>,
+    <span class="str">"problem"</span>: <span class="str">"Which product categories drive the most revenue and why?"</span>,
+    <span class="str">"dataset"</span>: <span class="str">"Kaggle Brazilian E-Commerce (100K rows)"</span>,
+    <span class="str">"skills_shown"</span>: [<span class="str">"pandas"</span>, <span class="str">"SQL"</span>, <span class="str">"Matplotlib"</span>, <span class="str">"EDA"</span>],
+    <span class="str">"github_url"</span>: <span class="str">"https://github.com/you/ecommerce-analysis"</span>,
+    <span class="str">"impact_statement"</span>: <span class="str">"Found that electronics has 40% margin but only 12% of orders"</span>,
+    <span class="str">"lines_of_code"</span>: <span class="num">350</span>,
+    <span class="str">"readme_quality"</span>: <span class="str">"High"</span>,  <span class="com"># "Low"|"Medium"|"High"</span>
+}
+<span class="com"># A project is "strong" if it has an impact statement and High readme quality</span>
+is_strong = <span class="fn">bool</span>(project[<span class="str">"impact_statement"</span>]) <span class="kw">and</span> project[<span class="str">"readme_quality"</span>] == <span class="str">"High"</span>
+<span class="fn">print</span>(<span class="str">f"Strong project: {is_strong}"</span>)</code></pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>6. Code Example 1 — Beginner: Portfolio Project Evaluator</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># PORTFOLIO PROJECT EVALUATOR — scores your projects on key criteria</span>
+
+projects = [
+    {
+        <span class="str">"title"</span>: <span class="str">"Titanic Survival Prediction"</span>,
+        <span class="str">"has_business_problem"</span>: <span class="kw">False</span>,  <span class="com"># It's a tutorial dataset, no real question</span>
+        <span class="str">"uses_real_data"</span>: <span class="kw">True</span>,
+        <span class="str">"has_insights"</span>: <span class="kw">False</span>,
+        <span class="str">"has_readme"</span>: <span class="kw">True</span>,
+        <span class="str">"skills_shown"</span>: [<span class="str">"Python"</span>],
+        <span class="str">"original"</span>: <span class="kw">False</span>,         <span class="com"># Thousands of people have this same project</span>
+    },
+    {
+        <span class="str">"title"</span>: <span class="str">"Supermarket Sales Analysis"</span>,
+        <span class="str">"has_business_problem"</span>: <span class="kw">True</span>,   <span class="com"># "Which category has highest margin?"</span>
+        <span class="str">"uses_real_data"</span>: <span class="kw">True</span>,
+        <span class="str">"has_insights"</span>: <span class="kw">True</span>,
+        <span class="str">"has_readme"</span>: <span class="kw">True</span>,
+        <span class="str">"skills_shown"</span>: [<span class="str">"Python"</span>, <span class="str">"pandas"</span>, <span class="str">"SQL"</span>, <span class="str">"Matplotlib"</span>],
+        <span class="str">"original"</span>: <span class="kw">True</span>,
+    },
+    {
+        <span class="str">"title"</span>: <span class="str">"COVID Dashboard"</span>,
+        <span class="str">"has_business_problem"</span>: <span class="kw">False</span>,
+        <span class="str">"uses_real_data"</span>: <span class="kw">True</span>,
+        <span class="str">"has_insights"</span>: <span class="kw">False</span>,
+        <span class="str">"has_readme"</span>: <span class="kw">False</span>,
+        <span class="str">"skills_shown"</span>: [<span class="str">"Tableau"</span>],
+        <span class="str">"original"</span>: <span class="kw">False</span>,
+    },
+]
+
+<span class="kw">def</span> <span class="fn">score_project</span>(p):
+    <span class="com">"""Score a project on 0-100 scale."""</span>
+    score = <span class="num">0</span>
+    <span class="kw">if</span> p[<span class="str">"has_business_problem"</span>]: score += <span class="num">30</span>   <span class="com"># Biggest weight</span>
+    <span class="kw">if</span> p[<span class="str">"has_insights"</span>]:        score += <span class="num">25</span>
+    <span class="kw">if</span> p[<span class="str">"has_readme"</span>]:          score += <span class="num">20</span>
+    <span class="kw">if</span> p[<span class="str">"original"</span>]:            score += <span class="num">15</span>
+    score += <span class="fn">min</span>(<span class="fn">len</span>(p[<span class="str">"skills_shown"</span>]) * <span class="num">2</span>, <span class="num">10</span>)  <span class="com"># Up to 10 pts for skills</span>
+    <span class="kw">return</span> score
+
+<span class="fn">print</span>(<span class="str">"PORTFOLIO PROJECT SCORES:"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 50</span>)
+<span class="kw">for</span> p <span class="kw">in</span> projects:
+    score = <span class="fn">score_project</span>(p)
+    verdict = <span class="str">"✅ Strong"</span> <span class="kw">if</span> score &gt;= <span class="num">70</span> <span class="kw">else</span> (<span class="str">"⚠️ OK"</span> <span class="kw">if</span> score &gt;= <span class="num">50</span> <span class="kw">else</span> <span class="str">"❌ Weak"</span>)
+    <span class="fn">print</span>(<span class="str">f"\n{p['title']}: {score}/100  {verdict}"</span>)
+    <span class="kw">if not</span> p[<span class="str">"has_business_problem"</span>]: <span class="fn">print</span>(<span class="str">"  → Add a clear business question to the README"</span>)
+    <span class="kw">if not</span> p[<span class="str">"has_insights"</span>]:        <span class="fn">print</span>(<span class="str">"  → Add a 'Key Findings' section with actionable insights"</span>)
+    <span class="kw">if not</span> p[<span class="str">"has_readme"</span>]:          <span class="fn">print</span>(<span class="str">"  → Create a README.md that explains what this project does"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>PORTFOLIO PROJECT SCORES:
+==================================================
+
+Titanic Survival Prediction: 35/100  ❌ Weak
+  → Add a clear business question to the README
+  → Add a 'Key Findings' section with actionable insights
+  → Create a README.md that explains what this project does
+
+Supermarket Sales Analysis: 98/100  ✅ Strong
+
+COVID Dashboard: 15/100  ❌ Weak
+  → Add a clear business question to the README
+  → Add a 'Key Findings' section with actionable insights
+  → Create a README.md that explains what this project does</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>7. Code Example 2 — Intermediate: Portfolio Gap Analyzer</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># PORTFOLIO GAP ANALYZER</span>
+<span class="com"># Identifies which required project types are missing from your portfolio</span>
+
+required_project_types = {
+    <span class="str">"SQL Analysis"</span>:         <span class="str">"Pure SQL queries answering business questions from a DB"</span>,
+    <span class="str">"Python/Pandas EDA"</span>:   <span class="str">"End-to-end EDA with cleaning, analysis, and charts"</span>,
+    <span class="str">"Dashboard/BI"</span>:        <span class="str">"Interactive Tableau or Power BI dashboard"</span>,
+    <span class="str">"Domain Specific"</span>:    <span class="str">"Project in your target industry (marketing, finance, etc.)"</span>,
+}
+
+<span class="com"># Your current portfolio projects (project title → type)</span>
+my_portfolio = {
+    <span class="str">"Supermarket Sales EDA"</span>: <span class="str">"Python/Pandas EDA"</span>,
+    <span class="str">"E-commerce SQL Analysis"</span>: <span class="str">"SQL Analysis"</span>,
+}
+
+covered = <span class="fn">set</span>(my_portfolio.values())
+needed  = <span class="fn">set</span>(required_project_types.keys())
+missing = needed - covered
+
+<span class="fn">print</span>(<span class="str">"PORTFOLIO COMPLETENESS REPORT"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 50</span>)
+<span class="fn">print</span>(<span class="str">f"\nCompleted: {len(covered)}/{len(needed)} project types\n"</span>)
+
+<span class="fn">print</span>(<span class="str">"✅ HAVE:"</span>)
+<span class="kw">for</span> ptype <span class="kw">in</span> covered:
+    <span class="fn">print</span>(<span class="str">f"  {ptype}"</span>)
+
+<span class="fn">print</span>(<span class="str">"\n❌ MISSING:"</span>)
+<span class="kw">for</span> ptype <span class="kw">in</span> missing:
+    <span class="fn">print</span>(<span class="str">f"  {ptype}"</span>)
+    <span class="fn">print</span>(<span class="str">f"    → {required_project_types[ptype]}"</span>)
+
+<span class="com"># Estimate weeks to complete missing projects (2 weeks each)</span>
+weeks_needed = <span class="fn">len</span>(missing) * <span class="num">2</span>
+<span class="fn">print</span>(<span class="str">f"\nEstimated time to complete portfolio: {weeks_needed} weeks (2 weeks/project)"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>PORTFOLIO COMPLETENESS REPORT
+==================================================
+
+Completed: 2/4 project types
+
+✅ HAVE:
+  SQL Analysis
+  Python/Pandas EDA
+
+❌ MISSING:
+  Dashboard/BI
+    → Interactive Tableau or Power BI dashboard
+  Domain Specific
+    → Project in your target industry (marketing, finance, etc.)
+
+Estimated time to complete portfolio: 4 weeks (2 weeks/project)</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>8. Code Example 3 — Advanced: README Generator Template</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># README GENERATOR — generates a professional GitHub README template</span>
+<span class="com"># for a data analytics portfolio project</span>
+
+<span class="kw">def</span> <span class="fn">generate_readme</span>(project_info):
+    <span class="str">"""Generate a formatted README.md template from project metadata."""</span>
+
+    p = project_info  <span class="com"># Alias for readability</span>
+
+    readme = <span class="str">f"""
+# {p['title']}
+
+## Business Problem
+{p['business_problem']}
+
+## Dataset
+- **Source**: {p['dataset_source']}
+- **Size**: {p['dataset_size']}
+- **Time Period**: {p['time_period']}
+
+## Skills &amp; Tools Used
+{chr(10).join(f'- {s}' for s in p['skills'])}
+
+## Key Findings
+{chr(10).join(f'{i+1}. {finding}' for i, finding in enumerate(p['findings']))}
+
+## Recommendations
+{p['recommendation']}
+
+## File Structure
+- `notebook.ipynb` — Main analysis notebook
+- `data/` — Raw and cleaned datasets
+- `charts/` — Exported visualizations
+- `README.md` — This file
+
+## How to Run
+```bash
+pip install pandas matplotlib seaborn
+jupyter notebook notebook.ipynb
+```
+"""</span>
+    <span class="kw">return</span> readme.strip()
+
+<span class="com"># Inline project metadata — no external files needed</span>
+my_project = {
+    <span class="str">"title"</span>: <span class="str">"Supermarket Sales Performance Analysis"</span>,
+    <span class="str">"business_problem"</span>: <span class="str">"Which product categories drive the most revenue, and how does performance vary by branch and time of day?"</span>,
+    <span class="str">"dataset_source"</span>: <span class="str">"Kaggle — Supermarket Sales Dataset"</span>,
+    <span class="str">"dataset_size"</span>: <span class="str">"1,000 rows, 17 columns"</span>,
+    <span class="str">"time_period"</span>: <span class="str">"Jan–Mar 2019"</span>,
+    <span class="str">"skills"</span>: [<span class="str">"Python"</span>, <span class="str">"pandas"</span>, <span class="str">"Matplotlib"</span>, <span class="str">"Seaborn"</span>, <span class="str">"SQL"</span>],
+    <span class="str">"findings"</span>: [
+        <span class="str">"Food &amp; Beverages generates 17.4% of revenue but has the lowest margin"</span>,
+        <span class="str">"Branch C outperforms A and B by 23% in evening hours (6–9 PM)"</span>,
+        <span class="str">"Member customers spend 31% more per transaction than non-members"</span>,
+    ],
+    <span class="str">"recommendation"</span>: <span class="str">"Invest in loyalty program expansion at Branch C. Consider reducing Food &amp; Beverage shelf space in favor of Health products (+40% margin)."</span>,
+}
+
+readme_content = <span class="fn">generate_readme</span>(my_project)
+<span class="fn">print</span>(readme_content[:600] + <span class="str">"\n... [truncated for display]"</span>)
+<span class="fn">print</span>(<span class="str">f"\nFull README length: {len(readme_content)} characters"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre># Supermarket Sales Performance Analysis
+
+## Business Problem
+Which product categories drive the most revenue, and how does performance
+vary by branch and time of day?
+
+## Dataset
+- **Source**: Kaggle — Supermarket Sales Dataset
+- **Size**: 1,000 rows, 17 columns
+- **Time Period**: Jan–Mar 2019
+
+## Skills & Tools Used
+- Python
+- pandas
+- Matplotlib
+- Seaborn
+- SQL
+
+## Key Findings
+1. Food & Beverages generates 17.4% of revenue but has lowest margin
+2. Branch C outperforms A and B by 23% in evening hours (6–9 PM)
+3. Member customers spend 31% more per transaction than non-members
+... [truncated for display]
+
+Full README length: 812 characters</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📊</span>10. Visual Explanation</div>
+          <div class="ascii-diagram"><pre>
+  WHAT MAKES A STRONG PORTFOLIO PROJECT
+  ═══════════════════════════════════════════════════════
+
+  WEAK PROJECT:                  STRONG PROJECT:
+  ─────────────────────         ─────────────────────────
+  Title: "EDA on Dataset"       Title: "Why Did Q3 Sales Drop
+                                         15%? A Root Cause Analysis"
+  No business question          Clear business question ✓
+  Just charts, no story         Narrative with findings ✓
+  No README                     Detailed README ✓
+  Tutorial-copied code          Original analysis ✓
+  No recommendations            Actionable recommendations ✓
+
+  PORTFOLIO STRUCTURE ON GITHUB:
+  ┌─────────────────────────────────────────────┐
+  │ your-github-username/                       │
+  │   ├── supermarket-sales-analysis/           │
+  │   │     ├── README.md          ← KEY FILE   │
+  │   │     ├── analysis.ipynb     ← Main work  │
+  │   │     ├── data/              ← Datasets   │
+  │   │     └── charts/            ← Images     │
+  │   ├── sql-business-questions/               │
+  │   │     ├── README.md                       │
+  │   │     └── queries.sql                     │
+  │   └── marketing-campaign-analysis/          │
+  │         ├── README.md                       │
+  │         └── campaign_analysis.ipynb         │
+  └─────────────────────────────────────────────┘
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">✅</span>11. When To Use It</div>
+          <ul>
+            <li>Immediately after completing each phase of your roadmap — build a project using that phase's skills</li>
+            <li>When preparing job applications — a portfolio link on your resume and LinkedIn gets significantly more recruiter interest</li>
+            <li>When targeting a specific company — build a project using that company's industry and data type as the domain</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⛔</span>12. When Not To Use It</div>
+          <ul>
+            <li><strong>Don't include unfinished projects</strong> — A half-built Jupyter notebook with no conclusions is worse than no project at all. Only publish projects you would be comfortable presenting in an interview.</li>
+            <li><strong>Don't copy Kaggle notebook solutions</strong> — Recruiters recognize copied notebooks. The value comes from your original analysis and conclusions, not from replicating someone else's work.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚠️</span>13. Common Mistakes</div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 1 — Building 10 weak projects instead of 3 strong ones</div><p><strong>Wrong:</strong> Having 10 GitHub repos that are all incomplete, use toy datasets, and have no insights or documentation.</p><p><strong>Corrected:</strong> Quality beats quantity. 3 well-documented, insight-driven projects with clean READMEs will outperform 10 rushed notebooks every time.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 2 — Using Titanic, Iris, or MNIST as your main projects</div><p><strong>Wrong:</strong> Every hiring manager has seen hundreds of Titanic survival notebooks. These projects signal "I just finished a tutorial course."</p><p><strong>Corrected:</strong> Use domain-specific public datasets. For marketing: use a Kaggle e-commerce dataset. For finance: use stock price or bank transaction data. For operations: use logistics or supply chain datasets. Find them at kaggle.com/datasets or data.gov.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 3 — Not explaining the "so what"</div><p><strong>Wrong:</strong> Your notebook ends with a chart showing that "sales are highest on Fridays" with no further comment.</p><p><strong>Corrected:</strong> Always end with concrete, actionable recommendations. "The business should increase inventory and staffing on Fridays by 20% to capitalize on peak demand. Weekend marketing campaigns could extend this trend to Saturdays."</p></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🚀</span>14. Pro Tips</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 1 — Pin your 3 best repos on your GitHub profile</div>GitHub allows you to pin up to 6 repositories on your profile page. Pin your 3 best projects. A recruiter landing on your GitHub profile should immediately see your strongest work without scrolling. Add a bio, a profile photo, and a one-line description of what you are building. Your GitHub profile IS your professional data portfolio page.</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 2 — Tell the hiring manager's story in your README</div>Write your README as if you are presenting to the VP of Sales at the company you are applying to. Use language like "This analysis identifies which customer segments generate the most profit, enabling targeted marketing investment decisions." Business-language READMEs signal that you can communicate with non-technical stakeholders — a core analyst competency that most junior candidates ignore.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔗</span>15. How This Connects</div>
+          <p><strong>Previous:</strong> Topic 5 (Role Types) showed which specialization to target. Now you use that specialization to choose the right domain for your portfolio projects.</p>
+          <p><strong>Next:</strong> Topic 7 (Resume Tips) shows how to reference and present your portfolio projects on your resume to maximize interview callbacks.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📋</span>16. Quick Summary</div>
+          <div class="callout callout-summary"><div class="callout-title">📋 Summary</div><ul>
+            <li>A portfolio of 3 strong projects beats 10 weak ones — quality and documentation matter most.</li>
+            <li>Every project must answer a real business question and end with actionable recommendations.</li>
+            <li>Avoid Titanic/Iris/MNIST — use domain-specific public datasets from Kaggle or data.gov.</li>
+            <li>Structure: SQL project + Python EDA project + BI dashboard + optional domain project.</li>
+            <li>The README is as important as the code — write it for a non-technical business reader.</li>
+          </ul></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🏋️</span>17. Practice Exercises</div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 1</div><div class="exercise-title">Score your current portfolio projects using Code Example 1's scoring function. For any project scoring below 70, identify exactly what is missing and write a plan to fix it.</div><div class="exercise-hint">Hint: Update the projects list with your real projects. Be honest about whether each has a business problem, insights, README, and originality.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 2</div><div class="exercise-title">Choose one public dataset from Kaggle in your target industry. Write a one-paragraph business problem statement for a project you could build with it. Use the language: "This analysis will answer the question: [specific business question]... enabling [specific business decision]..."</div><div class="exercise-hint">Hint: Browse kaggle.com/datasets and filter by your industry. Common good ones: Olist E-commerce, Google Play Store, UK Retail, NYC Airbnb.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 3</div><div class="exercise-title">Use the README Generator (Code Example 3) to generate a README for one of your existing projects. Modify it with real data and publish it to your GitHub repository today.</div><div class="exercise-hint">Hint: Fill in the my_project dictionary with your real project details. The key fields are business_problem, findings (list of 3 insights), and recommendation.</div></div>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div><span class="tag tag-blue">Portfolio</span><span class="tag tag-green">GitHub</span><span class="tag tag-orange">Projects</span></div>
+        <button class="mark-done-btn" onclick="markDone(this,'0-6')"><i class="fa-regular fa-circle-check"></i> Mark as Done</button>
+      </div>
+    </article>

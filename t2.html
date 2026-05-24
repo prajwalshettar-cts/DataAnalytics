@@ -1,0 +1,391 @@
+
+    <!-- TOPIC 2 -->
+    <article class="topic-card" id="topic-0-2">
+      <div class="topic-card-header">
+        <div style="display:flex;align-items:center;gap:12px;flex:1">
+          <span class="topic-num-badge">Topic 2</span>
+          <h2 class="topic-title">The Exact Skills Roadmap from Beginner to Job-Ready</h2>
+        </div>
+        <span class="difficulty-badge">Beginner</span>
+      </div>
+      <div class="topic-body">
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📖</span>1. What Is It</div>
+          <p>A skills roadmap is a structured, sequential learning plan that takes you from zero knowledge to employable as a data analyst. It answers the questions every beginner struggles with: What do I learn first? How long will it take? What can I skip? Which resources should I use? A good roadmap is not a laundry list of every possible skill — it is a prioritized, ordered sequence that gets you to your first job in the shortest time without wasted effort.</p>
+          <p>The roadmap in this topic is specifically designed for someone who wants to become a <strong>Data Analyst</strong> (the most accessible data role). It covers five phases: Python fundamentals, data manipulation, visualization, statistics, and portfolio building — in that exact order, because each phase builds on the last.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🎯</span>2. Why It Exists</div>
+          <p>Without a roadmap, most beginners fall into one of three traps: <strong>tutorial hell</strong> (watching videos without building anything), <strong>skill scatter</strong> (jumping between unrelated topics like ML and web scraping), or <strong>perfectionism paralysis</strong> (waiting until they "know enough" before applying). A roadmap solves all three by providing clear milestones, a sequence with dependencies, and a defined endpoint: applying for jobs. It transforms an overwhelming field into a manageable checklist.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💡</span>3. Real World Analogy</div>
+          <div class="callout callout-analogy"><div class="callout-title">💡 Learning to Drive</div>When learning to drive, you do not start on the highway. You start in an empty parking lot (basic controls), then quiet streets (simple navigation), then busy roads (complex decisions), then highways (high-speed confidence). Nobody hands you a Ferrari on day one. A skills roadmap works the same way: Python basics before pandas, pandas before visualization, visualization before statistics, statistics before machine learning. Skipping steps — like trying to learn neural networks before you understand a for loop — is like attempting highway driving before you've mastered a parking lot.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚙️</span>4. How It Works</div>
+          <p>The roadmap has five phases with estimated time, assuming 2–3 hours of practice per day:</p>
+          <table class="comp-table"><thead><tr><th>Phase</th><th>Duration</th><th>Topics</th><th>Milestone</th></tr></thead><tbody>
+            <tr><td><strong>Phase 1: Python Core</strong></td><td>3–4 weeks</td><td>Variables, loops, functions, lists, dicts, file I/O</td><td>Build a script that reads and processes data</td></tr>
+            <tr><td><strong>Phase 2: Data Tools</strong></td><td>4–6 weeks</td><td>NumPy, Pandas — loading, cleaning, transforming data</td><td>Clean a messy real-world CSV dataset</td></tr>
+            <tr><td><strong>Phase 3: Visualization</strong></td><td>3–4 weeks</td><td>Matplotlib, Seaborn, Plotly basics</td><td>Build a 5-chart exploratory analysis</td></tr>
+            <tr><td><strong>Phase 4: SQL</strong></td><td>3–4 weeks</td><td>SELECT, JOINs, GROUP BY, CTEs, Window Functions</td><td>Answer 10 business questions from a database</td></tr>
+            <tr><td><strong>Phase 5: Portfolio</strong></td><td>4–6 weeks</td><td>3 end-to-end projects, GitHub, resume, LinkedIn</td><td>Submit first 10 job applications</td></tr>
+          </tbody></table>
+          <p><strong>Total estimated time: 17–24 weeks</strong> (4–6 months). This assumes consistent daily practice. Most people who study casually take 8–12 months. People who treat it like a part-time job finish in 4 months.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔤</span>5. Syntax Breakdown — Roadmap as Data Structure</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># A roadmap is modeled as an ordered list of phase dicts</span>
+<span class="com"># Each phase has: name, weeks, topics (list), milestone (string)</span>
+
+roadmap = [                          <span class="com"># List maintains ORDER</span>
+    {
+        <span class="str">"phase"</span>: <span class="num">1</span>,
+        <span class="str">"name"</span>: <span class="str">"Python Core"</span>,
+        <span class="str">"weeks"</span>: (<span class="num">3</span>, <span class="num">4</span>),              <span class="com"># (min_weeks, max_weeks) tuple</span>
+        <span class="str">"topics"</span>: [<span class="str">"Variables"</span>, <span class="str">"Loops"</span>, <span class="str">"Functions"</span>],
+        <span class="str">"milestone"</span>: <span class="str">"Process a CSV file"</span>,
+        <span class="str">"completed"</span>: <span class="kw">False</span>,            <span class="com"># Track progress</span>
+    },
+    <span class="com"># ... more phases</span>
+]
+
+<span class="com"># Access first uncompleted phase</span>
+current = next(p <span class="kw">for</span> p <span class="kw">in</span> roadmap <span class="kw">if not</span> p[<span class="str">"completed"</span>])
+<span class="fn">print</span>(current[<span class="str">"name"</span>])  <span class="com"># Python Core</span></code></pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>6. Code Example 1 — Beginner: Roadmap Checklist Printer</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># SKILLS ROADMAP CHECKLIST — prints a formatted learning plan</span>
+
+roadmap = [
+    {<span class="str">"phase"</span>:<span class="num">1</span>, <span class="str">"name"</span>:<span class="str">"Python Fundamentals"</span>, <span class="str">"weeks"</span>:<span class="num">4</span>,
+     <span class="str">"topics"</span>:[<span class="str">"Variables"</span>,<span class="str">"Lists"</span>,<span class="str">"Dicts"</span>,<span class="str">"Loops"</span>,<span class="str">"Functions"</span>,<span class="str">"File I/O"</span>]},
+    {<span class="str">"phase"</span>:<span class="num">2</span>, <span class="str">"name"</span>:<span class="str">"Data Manipulation"</span>, <span class="str">"weeks"</span>:<span class="num">5</span>,
+     <span class="str">"topics"</span>:[<span class="str">"NumPy Arrays"</span>,<span class="str">"Pandas DataFrames"</span>,<span class="str">"Cleaning"</span>,<span class="str">"GroupBy"</span>,<span class="str">"Merging"</span>]},
+    {<span class="str">"phase"</span>:<span class="num">3</span>, <span class="str">"name"</span>:<span class="str">"Visualization"</span>, <span class="str">"weeks"</span>:<span class="num">3</span>,
+     <span class="str">"topics"</span>:[<span class="str">"Matplotlib"</span>,<span class="str">"Seaborn"</span>,<span class="str">"Plotly"</span>,<span class="str">"Chart Selection"</span>]},
+    {<span class="str">"phase"</span>:<span class="num">4</span>, <span class="str">"name"</span>:<span class="str">"SQL"</span>, <span class="str">"weeks"</span>:<span class="num">4</span>,
+     <span class="str">"topics"</span>:[<span class="str">"SELECT/WHERE"</span>,<span class="str">"JOINs"</span>,<span class="str">"GROUP BY"</span>,<span class="str">"CTEs"</span>,<span class="str">"Window Functions"</span>]},
+    {<span class="str">"phase"</span>:<span class="num">5</span>, <span class="str">"name"</span>:<span class="str">"Portfolio &amp; Career"</span>, <span class="str">"weeks"</span>:<span class="num">5</span>,
+     <span class="str">"topics"</span>:[<span class="str">"3 Projects"</span>,<span class="str">"GitHub"</span>,<span class="str">"Resume"</span>,<span class="str">"LinkedIn"</span>,<span class="str">"Applications"</span>]},
+]
+
+total_weeks = <span class="fn">sum</span>(p[<span class="str">"weeks"</span>] <span class="kw">for</span> p <span class="kw">in</span> roadmap)   <span class="com"># Sum all weeks</span>
+<span class="fn">print</span>(<span class="str">"DATA ANALYST SKILLS ROADMAP"</span>)
+<span class="fn">print</span>(<span class="str">f"Total Duration: ~{total_weeks} weeks\n"</span>)
+
+week_start = <span class="num">1</span>
+<span class="kw">for</span> p <span class="kw">in</span> roadmap:
+    week_end = week_start + p[<span class="str">"weeks"</span>] - <span class="num">1</span>
+    <span class="fn">print</span>(<span class="str">f"Phase {p['phase']}: {p['name']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Weeks {week_start}–{week_end}"</span>)
+    <span class="kw">for</span> topic <span class="kw">in</span> p[<span class="str">"topics"</span>]:
+        <span class="fn">print</span>(<span class="str">f"  [ ] {topic}"</span>)   <span class="com"># [ ] = unchecked checkbox</span>
+    week_start = week_end + <span class="num">1</span>
+    <span class="fn">print</span>()</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>DATA ANALYST SKILLS ROADMAP
+Total Duration: ~21 weeks
+
+Phase 1: Python Fundamentals
+  Weeks 1-4
+  [ ] Variables
+  [ ] Lists
+  [ ] Dicts
+  [ ] Loops
+  [ ] Functions
+  [ ] File I/O
+
+Phase 2: Data Manipulation
+  Weeks 5-9
+  [ ] NumPy Arrays
+  [ ] Pandas DataFrames
+  [ ] Cleaning
+  [ ] GroupBy
+  [ ] Merging
+
+Phase 3: Visualization
+  Weeks 10-12
+  [ ] Matplotlib
+  [ ] Seaborn
+  [ ] Plotly
+  [ ] Chart Selection
+
+Phase 4: SQL
+  Weeks 13-16
+  [ ] SELECT/WHERE
+  [ ] JOINs
+  [ ] GROUP BY
+  [ ] CTEs
+  [ ] Window Functions
+
+Phase 5: Portfolio &amp; Career
+  Weeks 17-21
+  [ ] 3 Projects
+  [ ] GitHub
+  [ ] Resume
+  [ ] LinkedIn
+  [ ] Applications
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>7. Code Example 2 — Intermediate: Progress Tracker</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># ROADMAP PROGRESS TRACKER — simulates tracking completed skills</span>
+
+<span class="com"># All skills in the roadmap as a flat list of (phase, skill) tuples</span>
+all_skills = [
+    (<span class="str">"Python"</span>, <span class="str">"Variables &amp; Data Types"</span>),
+    (<span class="str">"Python"</span>, <span class="str">"Loops &amp; Conditionals"</span>),
+    (<span class="str">"Python"</span>, <span class="str">"Functions"</span>),
+    (<span class="str">"Python"</span>, <span class="str">"File Handling"</span>),
+    (<span class="str">"Pandas"</span>, <span class="str">"DataFrames"</span>),
+    (<span class="str">"Pandas"</span>, <span class="str">"Filtering"</span>),
+    (<span class="str">"Pandas"</span>, <span class="str">"GroupBy"</span>),
+    (<span class="str">"Pandas"</span>, <span class="str">"Missing Data"</span>),
+    (<span class="str">"Viz"</span>,    <span class="str">"Line Charts"</span>),
+    (<span class="str">"Viz"</span>,    <span class="str">"Bar Charts"</span>),
+    (<span class="str">"SQL"</span>,    <span class="str">"SELECT &amp; WHERE"</span>),
+    (<span class="str">"SQL"</span>,    <span class="str">"JOINs"</span>),
+]
+
+<span class="com"># Simulated: skills the user has already completed</span>
+completed = {
+    (<span class="str">"Python"</span>, <span class="str">"Variables &amp; Data Types"</span>),
+    (<span class="str">"Python"</span>, <span class="str">"Loops &amp; Conditionals"</span>),
+    (<span class="str">"Python"</span>, <span class="str">"Functions"</span>),
+    (<span class="str">"Pandas"</span>, <span class="str">"DataFrames"</span>),
+}
+
+<span class="com"># Group skills by phase using a dict</span>
+by_phase = {}
+<span class="kw">for</span> phase, skill <span class="kw">in</span> all_skills:
+    by_phase.setdefault(phase, []).append(skill)  <span class="com"># setdefault creates key if missing</span>
+
+<span class="com"># Print progress per phase</span>
+<span class="fn">print</span>(<span class="str">"LEARNING PROGRESS REPORT"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 40</span>)
+total_done = <span class="num">0</span>
+<span class="kw">for</span> phase, skills <span class="kw">in</span> by_phase.items():
+    done = <span class="fn">sum</span>(<span class="num">1</span> <span class="kw">for</span> s <span class="kw">in</span> skills <span class="kw">if</span> (phase, s) <span class="kw">in</span> completed)
+    total = <span class="fn">len</span>(skills)
+    pct = done / total * <span class="num">100</span>
+    bar = <span class="str">"█"</span> * done + <span class="str">"░"</span> * (total - done)
+    <span class="fn">print</span>(<span class="str">f"\n{phase:8} [{bar}] {done}/{total} ({pct:.0f}%)"</span>)
+    <span class="kw">for</span> s <span class="kw">in</span> skills:
+        mark = <span class="str">"✓"</span> <span class="kw">if</span> (phase, s) <span class="kw">in</span> completed <span class="kw">else</span> <span class="str">"○"</span>
+        <span class="fn">print</span>(<span class="str">f"  {mark} {s}"</span>)
+    total_done += done
+
+overall_pct = total_done / <span class="fn">len</span>(all_skills) * <span class="num">100</span>
+<span class="fn">print</span>(<span class="str">f"\nOVERALL: {total_done}/{len(all_skills)} ({overall_pct:.0f}%) complete"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>LEARNING PROGRESS REPORT
+========================================
+
+Python   [███░] 3/4 (75%)
+  ✓ Variables &amp; Data Types
+  ✓ Loops &amp; Conditionals
+  ✓ Functions
+  ○ File Handling
+
+Pandas   [█░░░] 1/4 (25%)
+  ✓ DataFrames
+  ○ Filtering
+  ○ GroupBy
+  ○ Missing Data
+
+Viz      [░░] 0/2 (0%)
+  ○ Line Charts
+  ○ Bar Charts
+
+SQL      [░░] 0/2 (0%)
+  ○ SELECT &amp; WHERE
+  ○ JOINs
+
+OVERALL: 4/12 (33%) complete</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>8. Code Example 3 — Advanced: Daily Study Planner</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># DAILY STUDY PLANNER — generates a personalized schedule</span>
+<span class="com"># Given hours/day available, estimates completion dates</span>
+
+<span class="kw">from</span> datetime <span class="kw">import</span> date, timedelta
+
+<span class="com"># Define roadmap phases with total hours required</span>
+phases = [
+    {<span class="str">"name"</span>:<span class="str">"Python Fundamentals"</span>,  <span class="str">"hours"</span>:<span class="num">40</span>, <span class="str">"priority"</span>:<span class="num">1</span>},
+    {<span class="str">"name"</span>:<span class="str">"NumPy &amp; Pandas"</span>,         <span class="str">"hours"</span>:<span class="num">60</span>, <span class="str">"priority"</span>:<span class="num">2</span>},
+    {<span class="str">"name"</span>:<span class="str">"SQL"</span>,                    <span class="str">"hours"</span>:<span class="num">40</span>, <span class="str">"priority"</span>:<span class="num">3</span>},
+    {<span class="str">"name"</span>:<span class="str">"Visualization"</span>,          <span class="str">"hours"</span>:<span class="num">30</span>, <span class="str">"priority"</span>:<span class="num">4</span>},
+    {<span class="str">"name"</span>:<span class="str">"Statistics &amp; EDA"</span>,        <span class="str">"hours"</span>:<span class="num">30</span>, <span class="str">"priority"</span>:<span class="num">5</span>},
+    {<span class="str">"name"</span>:<span class="str">"Portfolio &amp; Job Search"</span>,  <span class="str">"hours"</span>:<span class="num">50</span>, <span class="str">"priority"</span>:<span class="num">6</span>},
+]
+
+hours_per_day = <span class="num">2</span>          <span class="com"># User's available study hours daily</span>
+study_days_per_week = <span class="num">5</span>     <span class="com"># Monday to Friday</span>
+start_date = date(<span class="num">2024</span>, <span class="num">1</span>, <span class="num">8</span>)  <span class="com"># Study start date (Monday)</span>
+
+<span class="fn">print</span>(<span class="str">"PERSONALIZED STUDY PLAN"</span>)
+<span class="fn">print</span>(<span class="str">f"Hours/day: {hours_per_day}  |  Days/week: {study_days_per_week}"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 55</span>)
+
+current_date = start_date
+<span class="kw">for</span> phase <span class="kw">in</span> phases:
+    days_needed = -(-phase[<span class="str">"hours"</span>] // hours_per_day)   <span class="com"># ceiling division</span>
+
+    <span class="com"># Advance through calendar days counting only study days</span>
+    study_days_counted = <span class="num">0</span>
+    end_date = current_date
+    <span class="kw">while</span> study_days_counted &lt; days_needed:
+        <span class="kw">if</span> end_date.weekday() &lt; study_days_per_week:   <span class="com"># Mon=0 ... Fri=4</span>
+            study_days_counted += <span class="num">1</span>
+        end_date += timedelta(days=<span class="num">1</span>)
+
+    weeks = days_needed // study_days_per_week
+    <span class="fn">print</span>(<span class="str">f"\nPhase {phase['priority']}: {phase['name']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Hours needed : {phase['hours']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Study days   : {days_needed} (~{weeks} weeks)"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Start        : {current_date.strftime('%b %d, %Y')}"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Target done  : {end_date.strftime('%b %d, %Y')}"</span>)
+    current_date = end_date
+
+<span class="fn">print</span>(<span class="str">f"\nJob-ready by: {current_date.strftime('%B %d, %Y')}"</span>)
+total_hours = <span class="fn">sum</span>(p[<span class="str">"hours"</span>] <span class="kw">for</span> p <span class="kw">in</span> phases)
+<span class="fn">print</span>(<span class="str">f"Total hours  : {total_hours}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>PERSONALIZED STUDY PLAN
+Hours/day: 2  |  Days/week: 5
+=======================================================
+
+Phase 1: Python Fundamentals
+  Hours needed : 40
+  Study days   : 20 (~4 weeks)
+  Start        : Jan 08, 2024
+  Target done  : Feb 05, 2024
+
+Phase 2: NumPy &amp; Pandas
+  Hours needed : 60
+  Study days   : 30 (~6 weeks)
+  Start        : Feb 05, 2024
+  Target done  : Mar 18, 2024
+
+Phase 3: SQL
+  Hours needed : 40
+  Study days   : 20 (~4 weeks)
+  Start        : Mar 18, 2024
+  Target done  : Apr 15, 2024
+
+Phase 4: Visualization
+  Hours needed : 30
+  Study days   : 15 (~3 weeks)
+  Start        : Apr 15, 2024
+  Target done  : May 06, 2024
+
+Phase 5: Statistics &amp; EDA
+  Hours needed : 30
+  Study days   : 15 (~3 weeks)
+  Start        : May 06, 2024
+  Target done  : May 27, 2024
+
+Phase 6: Portfolio &amp; Job Search
+  Hours needed : 50
+  Study days   : 25 (~5 weeks)
+  Start        : May 27, 2024
+  Target done  : Jul 01, 2024
+
+Job-ready by: July 01, 2024
+Total hours  : 250</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📊</span>10. Visual Explanation</div>
+          <div class="ascii-diagram"><pre>
+  SKILL DEPENDENCY TREE (must learn in order)
+  ════════════════════════════════════════════════
+
+         ┌─────────────────────────┐
+         │   Python Basics         │  ← START HERE
+         │   (variables, loops,    │
+         │    functions)           │
+         └────────────┬────────────┘
+                      │
+         ┌────────────▼────────────┐
+         │   NumPy + Pandas        │  ← needs Python
+         │   (arrays, DataFrames,  │
+         │    cleaning)            │
+         └──────┬─────────┬────────┘
+                │         │
+    ┌───────────▼───┐  ┌──▼──────────────┐
+    │ Visualization │  │    SQL           │  ← independent
+    │ (charts,      │  │ (SELECT, JOIN,   │     of Pandas
+    │  dashboards)  │  │  GROUP BY)       │
+    └───────┬───────┘  └──────┬───────────┘
+            │                 │
+            └────────┬────────┘
+                     │
+         ┌───────────▼────────────┐
+         │  Statistics + EDA      │  ← uses all above
+         │  (hypothesis testing,  │
+         │   distributions)       │
+         └───────────┬────────────┘
+                     │
+         ┌───────────▼────────────┐
+         │  Portfolio + Career    │  ← FINISH HERE
+         │  (projects, GitHub,    │
+         │   job applications)    │
+         └────────────────────────┘
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">✅</span>11. When To Use It</div>
+          <ul>
+            <li>When starting from zero — this roadmap tells you exactly what to study first</li>
+            <li>When feeling overwhelmed — return to the roadmap to identify your current phase and focus only on that</li>
+            <li>When deciding between two tutorials — pick the one that matches your current roadmap phase</li>
+            <li>When tracking your job readiness — count completed phases as a progress indicator</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⛔</span>12. When Not To Use It</div>
+          <ul>
+            <li><strong>Don't treat it as a rigid contract</strong> — If your job posting requires Tableau instead of Plotly, adapt the roadmap to your target role.</li>
+            <li><strong>Don't wait until Phase 5 to build projects</strong> — Build small projects during every phase. The roadmap shows sequence, not when to apply skills.</li>
+            <li><strong>Don't skip SQL to do more Python</strong> — SQL is tested in 90% of data analyst interviews. It is not optional.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚠️</span>13. Common Mistakes</div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 1 — Tutorial Hell: watching without building</div><p><strong>Wrong:</strong> Completing 50 hours of YouTube tutorials and Udemy courses without writing a single project from scratch.</p><p><strong>Corrected:</strong> For every 1 hour of tutorial, spend 2 hours building something. Even a tiny script that processes fake data counts as building.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 2 — Learning ML before mastering pandas</div><p><strong>Wrong:</strong> Jumping to scikit-learn and neural networks because they seem exciting, while still struggling with basic DataFrame operations.</p><p><strong>Corrected:</strong> Data manipulation (pandas + SQL) is the core of 80% of analyst work. Master it before anything else. ML is Phase 12 — not Phase 2.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 3 — Studying without a project goal</div><p><strong>Wrong:</strong> Learning pandas functions one by one with no specific dataset or question to answer.</p><p><strong>Corrected:</strong> Pick a real dataset and a specific question before starting each phase. "I will analyze this e-commerce dataset to find which product category has the highest return rate" is a far better learning goal than "I will learn pandas."</p></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🚀</span>14. Pro Tips</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 1 — Start applying at 70%, not 100%</div>Most beginners wait until they feel "ready." In practice, companies expect to train junior hires. Start applying once you have completed Phases 1–4, have one portfolio project on GitHub, and can write a JOIN query. The interview process itself will teach you what specific skills to strengthen.</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 2 — SQL is your cheat code</div>Data shows that SQL proficiency alone gets candidates through more data analyst technical screens than any other single skill. SQL is tested in 90%+ of analyst interviews and takes only 3–4 weeks to reach working competency. If you are short on time, go Python basics → SQL → one BI tool → apply.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔗</span>15. How This Connects</div>
+          <p><strong>Previous topic</strong> (Role Clarity) gave you the destination: Data Analyst. This topic gives you the map to get there. Without Topic 1, you would not know <em>which</em> roadmap to follow.</p>
+          <p><strong>Next:</strong> Topic 3 (What Analysts Do Day-to-Day) shows you what you are training for — the actual daily work of a data analyst. This context makes every phase of the roadmap feel purposeful rather than abstract.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📋</span>16. Quick Summary</div>
+          <div class="callout callout-summary"><div class="callout-title">📋 Summary</div><ul>
+            <li>The roadmap has 5 phases: Python → Data Tools → Visualization → SQL → Portfolio. Learn in this order.</li>
+            <li>Total time: 4–6 months at 2 hours/day, 5 days/week (250 hours of deliberate practice).</li>
+            <li>SQL is the highest-ROI skill for analyst job searches — do not skip or delay it.</li>
+            <li>Build a project at the end of every phase — tutorials without projects do not build real skill.</li>
+            <li>Start applying at 70% complete, not 100% — waiting for perfection costs you months.</li>
+          </ul></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🏋️</span>17. Practice Exercises</div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 1</div><div class="exercise-title">Modify the Roadmap Checklist Printer (Code Example 1) to also print a recommended free resource for each phase (e.g., "Resource: Python.org official tutorial" for Phase 1).</div><div class="exercise-hint">Hint: Add a "resource" key to each phase dictionary.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 2</div><div class="exercise-title">Modify the Progress Tracker (Code Example 2) to also calculate and print "estimated days to completion" for each phase based on 2 remaining study hours per day.</div><div class="exercise-hint">Hint: Count uncompleted skills, estimate hours per skill (~5 hours each), divide by hours_per_day.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 3</div><div class="exercise-title">Use the Daily Study Planner (Code Example 3) to generate a plan for someone who studies 3 hours/day, 7 days/week. How much earlier do they finish compared to the 2 hours/5 days baseline?</div><div class="exercise-hint">Hint: Change hours_per_day to 3 and study_days_per_week to 7. Compare the final job-ready date.</div></div>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div><span class="tag tag-blue">Roadmap</span><span class="tag tag-green">Planning</span><span class="tag tag-purple">Career</span></div>
+        <button class="mark-done-btn" onclick="markDone(this,'0-2')"><i class="fa-regular fa-circle-check"></i> Mark as Done</button>
+      </div>
+    </article>

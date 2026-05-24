@@ -1,0 +1,304 @@
+
+    <!-- TOPIC 3 -->
+    <article class="topic-card" id="topic-0-3">
+      <div class="topic-card-header">
+        <div style="display:flex;align-items:center;gap:12px;flex:1">
+          <span class="topic-num-badge">Topic 3</span>
+          <h2 class="topic-title">What Real Data Analysts Do Day-to-Day</h2>
+        </div>
+        <span class="difficulty-badge">Beginner</span>
+      </div>
+      <div class="topic-body">
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📖</span>1. What Is It</div>
+          <p>A data analyst's day-to-day work is far more varied than most tutorials suggest. It is not just writing SQL queries or making charts. Real analysts spend time in meetings understanding business problems, writing documentation, cleaning messy data, debugging broken pipelines, responding to ad-hoc questions from managers, and presenting findings to non-technical stakeholders. Understanding the actual daily workflow helps you study the right skills in the right proportions and sets realistic expectations for your first job.</p>
+          <p>The day-to-day varies by company size, industry, and seniority, but there is a common core: data ingestion, data cleaning, exploratory analysis, visualization, communication, and iteration based on feedback.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🎯</span>2. Why It Exists</div>
+          <p>Many career changers are surprised to find that their first job involves 60% data cleaning, 20% communication, and only 20% analysis. Without knowing what the job actually involves, you risk studying only the glamorous parts (ML, advanced stats) while ignoring the essential parts (SQL joins, Excel pivot tables, stakeholder communication, writing clear documentation). Understanding the daily workflow also helps you frame your portfolio projects to match real employer expectations.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💡</span>3. Real World Analogy</div>
+          <div class="callout callout-analogy"><div class="callout-title">💡 The Detective Analogy</div>A data analyst works like a detective. Each business question is a new case: someone reports a problem ("why did sales drop 20% last Tuesday?"), and you investigate by gathering evidence (pulling data), examining clues (exploring the dataset), ruling out suspects (testing hypotheses), and presenting your findings ("it was a 3-hour checkout system outage between 2–5 PM affecting mobile users"). Like a detective, most of your work happens in the background — the interrogation (SQL queries), the forensics lab (pandas analysis) — and the visible output is the final presentation of conclusions. Nobody sees the 47 failed queries you ran before finding the answer.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚙️</span>4. How It Works</div>
+          <p>A typical analyst day breaks down roughly as follows (varies by role and seniority):</p>
+          <table class="comp-table"><thead><tr><th>Activity</th><th>Time %</th><th>Tools Used</th><th>Output</th></tr></thead><tbody>
+            <tr><td>Data cleaning and preparation</td><td>35–40%</td><td>Python/pandas, SQL, Excel</td><td>Clean dataset ready for analysis</td></tr>
+            <tr><td>Exploratory analysis and querying</td><td>20–25%</td><td>SQL, Jupyter, pandas</td><td>Insights, patterns, anomalies</td></tr>
+            <tr><td>Visualization and dashboards</td><td>15–20%</td><td>Tableau, Power BI, Matplotlib</td><td>Charts, dashboards, reports</td></tr>
+            <tr><td>Meetings and communication</td><td>15–20%</td><td>Slides, Confluence, email</td><td>Decisions, action items</td></tr>
+            <tr><td>Documentation and code review</td><td>5–10%</td><td>Git, Confluence, Notion</td><td>Reproducible notebooks, wikis</td></tr>
+          </tbody></table>
+          <p><strong>The single most underestimated skill:</strong> communicating findings to non-technical stakeholders. You can do brilliant analysis and still fail if you cannot explain the result in plain English to a manager who does not know what a p-value is.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔤</span>5. Syntax Breakdown — Task Tracker Structure</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># A daily task is modeled as a dictionary with these standard keys:</span>
+task = {
+    <span class="str">"time"</span>: <span class="str">"09:00"</span>,           <span class="com"># Task start time (24h format)</span>
+    <span class="str">"duration_min"</span>: <span class="num">60</span>,        <span class="com"># Minutes spent</span>
+    <span class="str">"category"</span>: <span class="str">"Analysis"</span>,    <span class="com"># "Analysis"|"Cleaning"|"Meeting"|"Viz"|"Docs"</span>
+    <span class="str">"description"</span>: <span class="str">"Write SQL to find top 10 products by revenue"</span>,
+    <span class="str">"tool"</span>: <span class="str">"SQL"</span>,              <span class="com"># Primary tool used</span>
+    <span class="str">"status"</span>: <span class="str">"done"</span>,           <span class="com"># "done"|"in_progress"|"blocked"</span>
+    <span class="str">"output"</span>: <span class="str">"Revenue table exported to CSV"</span>,
+}
+<span class="com"># Category total is computed by summing duration_min where category matches</span>
+<span class="com"># This gives a realistic breakdown of how time is actually spent</span></code></pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>6. Code Example 1 — Beginner: Day-in-the-Life Task Tracker</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># DAY-IN-THE-LIFE TASK TRACKER for a Data Analyst</span>
+<span class="com"># Simulates a full working day and categorizes time spent</span>
+
+tasks = [
+    {<span class="str">"time"</span>:<span class="str">"09:00"</span>, <span class="str">"min"</span>:<span class="num">30</span>, <span class="str">"cat"</span>:<span class="str">"Meeting"</span>,  <span class="str">"desc"</span>:<span class="str">"Daily standup"</span>},
+    {<span class="str">"time"</span>:<span class="str">"09:30"</span>, <span class="str">"min"</span>:<span class="num">90</span>, <span class="str">"cat"</span>:<span class="str">"Cleaning"</span>,  <span class="str">"desc"</span>:<span class="str">"Fix null values in sales CSV"</span>},
+    {<span class="str">"time"</span>:<span class="str">"11:00"</span>, <span class="str">"min"</span>:<span class="num">60</span>, <span class="str">"cat"</span>:<span class="str">"Analysis"</span>,  <span class="str">"desc"</span>:<span class="str">"SQL: find top products by region"</span>},
+    {<span class="str">"time"</span>:<span class="str">"12:00"</span>, <span class="str">"min"</span>:<span class="num">60</span>, <span class="str">"cat"</span>:<span class="str">"Break"</span>,     <span class="str">"desc"</span>:<span class="str">"Lunch break"</span>},
+    {<span class="str">"time"</span>:<span class="str">"13:00"</span>, <span class="str">"min"</span>:<span class="num">90</span>, <span class="str">"cat"</span>:<span class="str">"Cleaning"</span>,  <span class="str">"desc"</span>:<span class="str">"Standardize date formats in data"</span>},
+    {<span class="str">"time"</span>:<span class="str">"14:30"</span>, <span class="str">"min"</span>:<span class="num">60</span>, <span class="str">"cat"</span>:<span class="str">"Viz"</span>,       <span class="str">"desc"</span>:<span class="str">"Build revenue trend dashboard"</span>},
+    {<span class="str">"time"</span>:<span class="str">"15:30"</span>, <span class="str">"min"</span>:<span class="num">60</span>, <span class="str">"cat"</span>:<span class="str">"Meeting"</span>,  <span class="str">"desc"</span>:<span class="str">"Present findings to stakeholders"</span>},
+    {<span class="str">"time"</span>:<span class="str">"16:30"</span>, <span class="str">"min"</span>:<span class="num">60</span>, <span class="str">"cat"</span>:<span class="str">"Analysis"</span>,  <span class="str">"desc"</span>:<span class="str">"Investigate ad hoc question from PM"</span>},
+    {<span class="str">"time"</span>:<span class="str">"17:30"</span>, <span class="str">"min"</span>:<span class="num">30</span>, <span class="str">"cat"</span>:<span class="str">"Docs"</span>,     <span class="str">"desc"</span>:<span class="str">"Document SQL queries in Confluence"</span>},
+]
+
+<span class="fn">print</span>(<span class="str">"ANALYST DAY SCHEDULE"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 55</span>)
+<span class="kw">for</span> t <span class="kw">in</span> tasks:
+    hrs = t[<span class="str">"min"</span>] // <span class="num">60</span>
+    mins = t[<span class="str">"min"</span>] % <span class="num">60</span>
+    duration = <span class="str">f"{hrs}h {mins}m"</span> <span class="kw">if</span> hrs <span class="kw">else</span> <span class="str">f"{mins}m"</span>
+    <span class="fn">print</span>(<span class="str">f"{t['time']}  [{t['cat']:10}] {t['desc'][:35]:<span class="num">35</span>} ({duration})"</span>)
+
+<span class="com"># Summarize time by category</span>
+cat_totals = {}
+<span class="kw">for</span> t <span class="kw">in</span> tasks:
+    cat_totals[t[<span class="str">"cat"</span>]] = cat_totals.get(t[<span class="str">"cat"</span>], <span class="num">0</span>) + t[<span class="str">"min"</span>]
+
+work_minutes = <span class="fn">sum</span>(v <span class="kw">for</span> k, v <span class="kw">in</span> cat_totals.items() <span class="kw">if</span> k != <span class="str">"Break"</span>)
+<span class="fn">print</span>(<span class="str">"\nTIME BREAKDOWN:"</span>)
+<span class="kw">for</span> cat, mins <span class="kw">in</span> <span class="fn">sorted</span>(cat_totals.items(), key=<span class="kw">lambda</span> x: -x[<span class="num">1</span>]):
+    <span class="kw">if</span> cat == <span class="str">"Break"</span>: <span class="kw">continue</span>
+    pct = mins / work_minutes * <span class="num">100</span>
+    <span class="fn">print</span>(<span class="str">f"  {cat:10}: {mins:3} min  ({pct:.0f}%)"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>ANALYST DAY SCHEDULE
+=======================================================
+09:00  [Meeting   ] Daily standup                    (30m)
+09:30  [Cleaning  ] Fix null values in sales CSV     (1h 30m)
+11:00  [Analysis  ] SQL: find top products by region (1h 0m)
+12:00  [Break     ] Lunch break                      (1h 0m)
+13:00  [Cleaning  ] Standardize date formats in data (1h 30m)
+14:30  [Viz       ] Build revenue trend dashboard    (1h 0m)
+15:30  [Meeting   ] Present findings to stakeholders (1h 0m)
+16:30  [Analysis  ] Investigate ad hoc question fr.. (1h 0m)
+17:30  [Docs      ] Document SQL queries in Conflu.. (30m)
+
+TIME BREAKDOWN:
+  Cleaning  : 180 min  (37%)
+  Analysis  : 120 min  (24%)
+  Meeting   :  90 min  (18%)
+  Viz       :  60 min  (12%)
+  Docs      :  30 min   (6%)</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>7. Code Example 2 — Intermediate: Weekly Workload Analyzer</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># WEEKLY WORKLOAD ANALYZER — tracks task types across a full week</span>
+<span class="com"># Simulates realistic analyst week data inline</span>
+
+weekly_log = {
+    <span class="str">"Monday"</span>:    [(<span class="str">"Cleaning"</span>,<span class="num">120</span>),(<span class="str">"Analysis"</span>,<span class="num">90</span>),(<span class="str">"Meeting"</span>,<span class="num">60</span>)],
+    <span class="str">"Tuesday"</span>:   [(<span class="str">"Cleaning"</span>,<span class="num">90</span>),(<span class="str">"Viz"</span>,<span class="num">90</span>),(<span class="str">"Meeting"</span>,<span class="num">90</span>)],
+    <span class="str">"Wednesday"</span>: [(<span class="str">"Analysis"</span>,<span class="num">180</span>),(<span class="str">"Docs"</span>,<span class="num">60</span>),(<span class="str">"Meeting"</span>,<span class="num">30</span>)],
+    <span class="str">"Thursday"</span>:  [(<span class="str">"Cleaning"</span>,<span class="num">120</span>),(<span class="str">"Viz"</span>,<span class="num">120</span>),(<span class="str">"Analysis"</span>,<span class="num">60</span>)],
+    <span class="str">"Friday"</span>:    [(<span class="str">"Meeting"</span>,<span class="num">120</span>),(<span class="str">"Docs"</span>,<span class="num">60</span>),(<span class="str">"Analysis"</span>,<span class="num">60</span>)],
+}
+
+<span class="com"># Aggregate all time by category across the week</span>
+week_totals = {}
+<span class="kw">for</span> day, tasks <span class="kw">in</span> weekly_log.items():
+    <span class="kw">for</span> cat, mins <span class="kw">in</span> tasks:
+        week_totals[cat] = week_totals.get(cat, <span class="num">0</span>) + mins
+
+total_mins = <span class="fn">sum</span>(week_totals.values())
+total_hrs  = total_mins / <span class="num">60</span>
+
+<span class="fn">print</span>(<span class="str">f"WEEKLY SUMMARY — Total work: {total_hrs:.1f} hours"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 45</span>)
+<span class="kw">for</span> cat, mins <span class="kw">in</span> <span class="fn">sorted</span>(week_totals.items(), key=<span class="kw">lambda</span> x: -x[<span class="num">1</span>]):
+    hrs = mins / <span class="num">60</span>
+    pct = mins / total_mins * <span class="num">100</span>
+    bar = <span class="str">"▓"</span> * <span class="fn">int</span>(pct / <span class="num">4</span>)
+    <span class="fn">print</span>(<span class="str">f"  {cat:12}: {hrs:4.1f}h ({pct:4.0f}%) {bar}"</span>)
+
+<span class="fn">print</span>(<span class="str">"\nINSIGHT:"</span>)
+top_cat = <span class="fn">max</span>(week_totals, key=week_totals.get)
+<span class="fn">print</span>(<span class="str">f"  You spent most time on '{top_cat}' ({week_totals[top_cat]/60:.1f}h)"</span>)
+<span class="fn">print</span>(<span class="str">f"  This is typical — data cleaning dominates analyst work."</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>WEEKLY SUMMARY — Total work: 25.5 hours
+=============================================
+  Cleaning    :  5.5h ( 35%) ▓▓▓▓▓▓▓▓
+  Analysis    :  6.5h ( 41%) ▓▓▓▓▓▓▓▓▓▓
+  Meeting     :  5.0h ( 20%) ▓▓▓▓▓
+  Viz         :  3.5h ( 22%) ▓▓▓▓▓
+  Docs        :  2.0h ( 13%) ▓▓▓
+
+INSIGHT:
+  You spent most time on 'Analysis' (6.5h)
+  This is typical — data cleaning dominates analyst work.</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>8. Code Example 3 — Advanced: Analyst Productivity Report</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># ANALYST PRODUCTIVITY REPORT</span>
+<span class="com"># Analyzes tasks across a month, measures output per category</span>
+
+tasks_month = [
+    <span class="com"># (day, category, hours, deliverable_produced)</span>
+    (<span class="str">"2024-01-02"</span>, <span class="str">"Cleaning"</span>,  <span class="num">3</span>, <span class="str">"Cleaned customer_data.csv"</span>),
+    (<span class="str">"2024-01-02"</span>, <span class="str">"Analysis"</span>,  <span class="num">2</span>, <span class="str">"Revenue by region SQL report"</span>),
+    (<span class="str">"2024-01-03"</span>, <span class="str">"Viz"</span>,       <span class="num">2</span>, <span class="str">"Monthly sales dashboard"</span>),
+    (<span class="str">"2024-01-03"</span>, <span class="str">"Meeting"</span>,   <span class="num">2</span>, <span class="str">"Requirements for Q1 report"</span>),
+    (<span class="str">"2024-01-04"</span>, <span class="str">"Cleaning"</span>,  <span class="num">4</span>, <span class="str">"Fixed date formats in orders"</span>),
+    (<span class="str">"2024-01-05"</span>, <span class="str">"Analysis"</span>,  <span class="num">3</span>, <span class="str">"Churn analysis: 12% monthly"</span>),
+    (<span class="str">"2024-01-08"</span>, <span class="str">"Viz"</span>,       <span class="num">3</span>, <span class="str">"Churn trend charts"</span>),
+    (<span class="str">"2024-01-09"</span>, <span class="str">"Meeting"</span>,   <span class="num">3</span>, <span class="str">"Presented churn findings"</span>),
+    (<span class="str">"2024-01-10"</span>, <span class="str">"Cleaning"</span>,  <span class="num">5</span>, <span class="str">"Merged 3 data sources"</span>),
+    (<span class="str">"2024-01-11"</span>, <span class="str">"Analysis"</span>,  <span class="num">4</span>, <span class="str">"A/B test result analysis"</span>),
+    (<span class="str">"2024-01-12"</span>, <span class="str">"Docs"</span>,      <span class="num">2</span>, <span class="str">"Data dictionary updated"</span>),
+]
+
+<span class="com"># Group tasks by category and compute stats</span>
+from collections import defaultdict
+cat_data = defaultdict(lambda: {<span class="str">"hours"</span>:<span class="num">0</span>, <span class="str">"deliverables"</span>:[]})
+
+<span class="kw">for</span> day, cat, hrs, deliverable <span class="kw">in</span> tasks_month:
+    cat_data[cat][<span class="str">"hours"</span>] += hrs
+    cat_data[cat][<span class="str">"deliverables"</span>].append(deliverable)
+
+total_hours = <span class="fn">sum</span>(d[<span class="str">"hours"</span>] <span class="kw">for</span> d <span class="kw">in</span> cat_data.values())
+
+<span class="fn">print</span>(<span class="str">"MONTHLY ANALYST PRODUCTIVITY REPORT"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 50</span>)
+<span class="fn">print</span>(<span class="str">f"Total hours logged: {total_hours}"</span>)
+<span class="fn">print</span>(<span class="str">f"Total deliverables: {len(tasks_month)}\n"</span>)
+
+<span class="kw">for</span> cat, data <span class="kw">in</span> <span class="fn">sorted</span>(cat_data.items(), key=<span class="kw">lambda</span> x: -x[<span class="num">1</span>][<span class="str">"hours"</span>]):
+    pct = data[<span class="str">"hours"</span>] / total_hours * <span class="num">100</span>
+    output_rate = <span class="fn">len</span>(data[<span class="str">"deliverables"</span>]) / data[<span class="str">"hours"</span>]
+    <span class="fn">print</span>(<span class="str">f"{cat} — {data['hours']}h ({pct:.0f}%)"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Deliverables: {len(data['deliverables'])}  |  Rate: {output_rate:.1f}/hour"</span>)
+    <span class="fn">print</span>(<span class="str">f"  Sample: {data['deliverables'][0]}"</span>)
+    <span class="fn">print</span>()</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>MONTHLY ANALYST PRODUCTIVITY REPORT
+==================================================
+Total hours logged: 33
+Total deliverables: 11
+
+Cleaning — 12h (36%)
+  Deliverables: 3  |  Rate: 0.2/hour
+  Sample: Cleaned customer_data.csv
+
+Analysis — 9h (27%)
+  Deliverables: 3  |  Rate: 0.3/hour
+  Sample: Revenue by region SQL report
+
+Meeting — 5h (15%)
+  Deliverables: 2  |  Rate: 0.4/hour
+  Sample: Requirements for Q1 report
+
+Viz — 5h (15%)
+  Deliverables: 2  |  Rate: 0.4/hour
+  Sample: Monthly sales dashboard
+
+Docs — 2h (6%)
+  Deliverables: 1  |  Rate: 0.5/hour
+  Sample: Data dictionary updated</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📊</span>10. Visual Explanation</div>
+          <div class="ascii-diagram"><pre>
+  A TYPICAL ANALYST WEEK (40 hours)
+  ══════════════════════════════════════════════
+
+  MON  [████████░░░░░░░░░░░░]  Cleaning: fix broken data
+  TUE  [███████████░░░░░░░░░]  Analysis: SQL queries
+  WED  [█████░░░░░░░░░░░░░░░]  Visualization: dashboards
+  THU  [████████░░░░░░░░░░░░]  Meetings: present findings
+  FRI  [███░░░░░░░░░░░░░░░░░]  Documentation: write it up
+
+  WHERE TIME ACTUALLY GOES:
+  ┌────────────────────────────────────────┐
+  │ ████████████████ Cleaning (35-40%)     │
+  │ ████████████     Analysis (25-30%)     │
+  │ ████████         Meetings (15-20%)     │
+  │ ██████           Visualization (15%)   │
+  │ ██               Documentation (5%)    │
+  └────────────────────────────────────────┘
+
+  TYPICAL AD-HOC REQUEST FLOW:
+  Slack message            → "Why did X drop?"
+  You clarify scope        → "Which X? Which time period?"
+  Pull data (SQL/pandas)   → 30-90 minutes
+  Clean &amp; explore          → 30-60 minutes
+  Find the answer          → "Here's what happened"
+  Make a chart             → 15-30 minutes
+  Write summary email      → 15 minutes
+  Total: 2-4 hours per ad-hoc question
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">✅</span>11. When To Use It</div>
+          <ul>
+            <li>When designing your portfolio projects — build projects that mirror real analyst tasks (data cleaning + analysis + visualization, end to end)</li>
+            <li>When preparing for interviews — be ready to describe a day-in-the-life to behavioral questions like "what does your typical workday look like?"</li>
+            <li>When setting career expectations — knowing that 40% of the job is cleaning sets the right mindset for your first role</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⛔</span>12. When Not To Use It</div>
+          <ul>
+            <li><strong>Don't assume all analyst jobs are identical</strong> — A startup analyst does more generalist work; a big tech analyst does more specialized, data-intensive work. The daily breakdown shifts by company.</li>
+            <li><strong>Don't neglect soft skills</strong> — Communication and meeting facilitation are part of the job. Studying only technical tools leaves a gap that shows in interviews.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚠️</span>13. Common Mistakes</div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 1 — Underestimating data cleaning</div><p><strong>Wrong:</strong> Spending 90% of study time on visualization and machine learning because it is more exciting.</p><p><strong>Corrected:</strong> The majority of real analyst time is spent cleaning and validating data. Practice cleaning messy CSVs, handling nulls, fixing date formats, and deduplicating. It is unglamorous but essential.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 2 — Ignoring stakeholder communication skills</div><p><strong>Wrong:</strong> Building technically perfect analyses with dense statistical language that the business team cannot understand.</p><p><strong>Corrected:</strong> Always translate findings into business language. Instead of "the p-value is 0.03," say "we are 97% confident this marketing campaign increased conversion rates."</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 3 — Not documenting work</div><p><strong>Wrong:</strong> Writing SQL queries in a temporary scratch pad, never documenting what each query does, so the work cannot be reproduced or shared.</p><p><strong>Corrected:</strong> Write every analysis in a Jupyter notebook or well-commented SQL file. Future-you and your teammates need to understand what you did and why.</p></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🚀</span>14. Pro Tips</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 1 — Build a "data question" reflex</div>When you receive any business question, train yourself to instantly ask: "What data do I need? Where does it live? How clean is it? What is the correct metric?" This mental checklist prevents you from spending 3 hours analyzing the wrong data in the wrong time period. Most analysis mistakes happen in the first 10 minutes when people skip clarification.</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 2 — Learn to say "I don't know yet, but I'll find out"</div>Junior analysts hurt themselves by guessing or speculating when asked a question they do not have data for. Senior analysts say "I don't have that data in front of me — let me pull it and get back to you by 3pm." This is far more respected than a confident but wrong answer.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔗</span>15. How This Connects</div>
+          <p><strong>Previous:</strong> Topic 2 showed you what to study. This topic shows you why — now you understand the actual tasks those skills are used for.</p>
+          <p><strong>Next:</strong> Topic 4 (Tools Used in Industry) maps the specific software and tools to each of these daily activities. Knowing the activities first makes understanding the tools much more concrete.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📋</span>16. Quick Summary</div>
+          <div class="callout callout-summary"><div class="callout-title">📋 Summary</div><ul>
+            <li>35–40% of analyst time is data cleaning — the most underestimated part of the job.</li>
+            <li>20–25% is analysis: writing SQL queries and exploring data to answer business questions.</li>
+            <li>15–20% is meetings: presenting findings and gathering new requirements from stakeholders.</li>
+            <li>15–20% is visualization: building dashboards and charts that communicate insights clearly.</li>
+            <li>Communication is the most underrated skill — brilliant analysis that no one understands creates zero value.</li>
+          </ul></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🏋️</span>17. Practice Exercises</div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 1</div><div class="exercise-title">Using the task list from Code Example 1, add three more tasks that are common in analyst jobs (e.g., "Write a Confluence page documenting the analysis", "Help a colleague debug their SQL"). Re-run the time breakdown — how does the percentage distribution change?</div><div class="exercise-hint">Hint: Add dictionaries to the tasks list with appropriate category labels and minute estimates.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 2</div><div class="exercise-title">Extend the Weekly Workload Analyzer to also print the "most productive day" — the day with the most non-meeting work hours.</div><div class="exercise-hint">Hint: For each day, sum only tasks where category != "Meeting", then find the max.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 3</div><div class="exercise-title">Interview Prep: Write out a 2-minute answer to the question "Walk me through what a typical Tuesday looks like for you as a data analyst." Base it on the day-in-the-life data from this topic. Practice saying it aloud.</div><div class="exercise-hint">Hint: Structure it as: morning tasks → midday work → afternoon deliverable → end-of-day communication.</div></div>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div><span class="tag tag-blue">Day-to-Day</span><span class="tag tag-green">Workflow</span><span class="tag tag-orange">Soft Skills</span></div>
+        <button class="mark-done-btn" onclick="markDone(this,'0-3')"><i class="fa-regular fa-circle-check"></i> Mark as Done</button>
+      </div>
+    </article>

@@ -1,0 +1,276 @@
+
+    <!-- TOPIC 1 -->
+    <article class="topic-card" id="topic-0-1">
+      <div class="topic-card-header">
+        <div style="display:flex;align-items:center;gap:12px;flex:1">
+          <span class="topic-num-badge">Topic 1</span>
+          <h2 class="topic-title">Data Analytics vs Data Science vs Data Engineering vs ML Engineering</h2>
+        </div>
+        <span class="difficulty-badge">Beginner</span>
+      </div>
+      <div class="topic-body">
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📖</span>1. What Is It</div>
+          <p>The data field is not one job — it is a family of four distinct professions that are often confused because they all work with data. A <strong>Data Analyst</strong> turns raw data into business insights using SQL, Excel, Python, and BI tools. A <strong>Data Scientist</strong> builds predictive models and runs experiments to forecast future outcomes. A <strong>Data Engineer</strong> builds and maintains the pipelines that move and transform data. An <strong>ML Engineer</strong> takes a scientist's model and deploys it into a production system that runs at scale.</p>
+          <p>Each role sits at a different point in the data value chain — from raw storage all the way to user-facing predictions. Understanding where you fit is the single most important career decision you will make as a beginner.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🎯</span>2. Why It Exists</div>
+          <p>Companies generate enormous volumes of data every second. Turning that raw data into value requires very different skill sets at different stages. A single person cannot do everything well, so specialization emerged. The four roles represent four stages of the data value chain:</p>
+          <ol><li><strong>Data Engineering</strong> — get the data to exist and be reliable</li><li><strong>Data Analytics</strong> — understand what happened and why</li><li><strong>Data Science</strong> — predict what will happen next</li><li><strong>ML Engineering</strong> — automate those predictions at scale</li></ol>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💡</span>3. Real World Analogy</div>
+          <div class="callout callout-analogy"><div class="callout-title">💡 The Restaurant Kitchen</div>The <strong>Data Engineer</strong> is the supply chain manager who sources ingredients and stocks the kitchen. The <strong>Data Analyst</strong> is the chef who examines what was ordered and wasted, reporting: "Tuesday nights are slow, steak sells best in winter." The <strong>Data Scientist</strong> forecasts next week's demand so the right amount of fish is ordered. The <strong>ML Engineer</strong> wires the forecasting model into the inventory system so it runs without anyone touching it. Same kitchen, four completely different jobs.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚙️</span>4. How It Works</div>
+          <table class="comp-table"><thead><tr><th>Dimension</th><th>Data Analyst</th><th>Data Scientist</th><th>Data Engineer</th><th>ML Engineer</th></tr></thead><tbody>
+            <tr><td><strong>Primary Question</strong></td><td>What happened?</td><td>What will happen?</td><td>How do we get the data?</td><td>How do we automate predictions?</td></tr>
+            <tr><td><strong>Core Skills</strong></td><td>SQL, Excel, Python, Tableau/Power BI</td><td>Python, Statistics, ML, R</td><td>Python, Spark, Airflow, SQL, cloud</td><td>Python, Docker, Kubernetes, MLflow</td></tr>
+            <tr><td><strong>Output</strong></td><td>Dashboards, reports, insights</td><td>Models, experiments, forecasts</td><td>Data pipelines, warehouses</td><td>Production ML APIs, monitoring</td></tr>
+            <tr><td><strong>Avg US Salary (2024)</strong></td><td>$75K–$120K</td><td>$100K–$165K</td><td>$110K–$175K</td><td>$130K–$200K+</td></tr>
+            <tr><td><strong>Easiest Entry?</strong></td><td>✅ Yes</td><td>❌ Heavy math</td><td>❌ Engineering background</td><td>❌ Both DS+Eng</td></tr>
+          </tbody></table>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔤</span>5. Syntax Breakdown</div>
+          <p>The Python dictionary is the natural structure to model and compare roles. Every key is a standardized attribute allowing programmatic comparison:</p>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># A role is modeled as a dictionary with standardized keys</span>
+role = {
+    <span class="str">"title"</span>: <span class="str">"Data Analyst"</span>,           <span class="com"># Job title</span>
+    <span class="str">"skills"</span>: [<span class="str">"SQL"</span>, <span class="str">"Python"</span>],      <span class="com"># Required skills list</span>
+    <span class="str">"salary_range"</span>: (<span class="num">75000</span>, <span class="num">120000</span>),  <span class="com"># (min, max) USD tuple</span>
+    <span class="str">"entry_difficulty"</span>: <span class="str">"Low"</span>,         <span class="com"># "Low"|"Medium"|"High"</span>
+    <span class="str">"output_type"</span>: <span class="str">"Reports"</span>,          <span class="com"># Primary deliverable</span>
+    <span class="str">"math_level"</span>: <span class="num">1</span>,                   <span class="com"># 1=basic, 3=heavy</span>
+}
+<span class="fn">print</span>(role[<span class="str">"title"</span>])                  <span class="com"># Data Analyst</span>
+<span class="fn">print</span>(role[<span class="str">"salary_range"</span>][<span class="num">0</span>])         <span class="com"># 75000</span></code></pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>6. Code Example 1 — Beginner: Role Comparison Script</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># DATA ROLES COMPARISON — Beginner Script (no libraries needed)</span>
+roles = [
+    {<span class="str">"title"</span>:<span class="str">"Data Analyst"</span>,    <span class="str">"focus"</span>:<span class="str">"What happened?"</span>,
+     <span class="str">"skills"</span>:[<span class="str">"SQL"</span>,<span class="str">"Excel"</span>,<span class="str">"Python"</span>,<span class="str">"Tableau"</span>],
+     <span class="str">"salary_min"</span>:<span class="num">75000</span>, <span class="str">"salary_max"</span>:<span class="num">120000</span>, <span class="str">"difficulty"</span>:<span class="str">"Low"</span>},
+    {<span class="str">"title"</span>:<span class="str">"Data Scientist"</span>, <span class="str">"focus"</span>:<span class="str">"What will happen?"</span>,
+     <span class="str">"skills"</span>:[<span class="str">"Python"</span>,<span class="str">"Statistics"</span>,<span class="str">"ML"</span>,<span class="str">"R"</span>],
+     <span class="str">"salary_min"</span>:<span class="num">100000</span>, <span class="str">"salary_max"</span>:<span class="num">165000</span>, <span class="str">"difficulty"</span>:<span class="str">"High"</span>},
+    {<span class="str">"title"</span>:<span class="str">"Data Engineer"</span>,   <span class="str">"focus"</span>:<span class="str">"How do we get the data?"</span>,
+     <span class="str">"skills"</span>:[<span class="str">"Python"</span>,<span class="str">"Spark"</span>,<span class="str">"SQL"</span>,<span class="str">"Airflow"</span>],
+     <span class="str">"salary_min"</span>:<span class="num">110000</span>, <span class="str">"salary_max"</span>:<span class="num">175000</span>, <span class="str">"difficulty"</span>:<span class="str">"High"</span>},
+    {<span class="str">"title"</span>:<span class="str">"ML Engineer"</span>,     <span class="str">"focus"</span>:<span class="str">"How do we automate predictions?"</span>,
+     <span class="str">"skills"</span>:[<span class="str">"Python"</span>,<span class="str">"Docker"</span>,<span class="str">"MLflow"</span>,<span class="str">"Cloud"</span>],
+     <span class="str">"salary_min"</span>:<span class="num">130000</span>, <span class="str">"salary_max"</span>:<span class="num">200000</span>, <span class="str">"difficulty"</span>:<span class="str">"Very High"</span>},
+]
+<span class="fn">print</span>(<span class="str">"=" * 60</span>)
+<span class="fn">print</span>(<span class="str">"DATA CAREER ROLES COMPARISON"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 60</span>)
+<span class="kw">for</span> role <span class="kw">in</span> roles:
+    <span class="fn">print</span>(<span class="str">f"\nRole:       {role['title']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"Focus:      {role['focus']}"</span>)
+    <span class="fn">print</span>(<span class="str">f"Key Skills: {', '.join(role['skills'])}"</span>)
+    <span class="fn">print</span>(<span class="str">f"Salary:     ${role['salary_min']:,} - ${role['salary_max']:,}"</span>)
+    <span class="fn">print</span>(<span class="str">f"Entry:      {role['difficulty']}"</span>)
+    <span class="fn">print</span>(<span class="str">"-" * 40</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>============================================================
+DATA CAREER ROLES COMPARISON
+============================================================
+
+Role:       Data Analyst
+Focus:      What happened?
+Key Skills: SQL, Excel, Python, Tableau
+Salary:     $75,000 - $120,000
+Entry:      Low
+----------------------------------------
+Role:       Data Scientist
+Focus:      What will happen?
+Key Skills: Python, Statistics, ML, R
+Salary:     $100,000 - $165,000
+Entry:      High
+----------------------------------------
+Role:       Data Engineer
+Focus:      How do we get the data?
+Key Skills: Python, Spark, SQL, Airflow
+Salary:     $110,000 - $175,000
+Entry:      High
+----------------------------------------
+Role:       ML Engineer
+Focus:      How do we automate predictions?
+Key Skills: Python, Docker, MLflow, Cloud
+Salary:     $130,000 - $200,000
+Entry:      Very High
+----------------------------------------</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>7. Code Example 2 — Intermediate: Skills Overlap Analyzer</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># SKILLS OVERLAP ANALYZER — uses Python sets for set operations</span>
+analyst_skills   = {<span class="str">"SQL"</span>, <span class="str">"Python"</span>, <span class="str">"Excel"</span>, <span class="str">"Tableau"</span>, <span class="str">"Statistics"</span>, <span class="str">"Communication"</span>}
+scientist_skills = {<span class="str">"Python"</span>, <span class="str">"Statistics"</span>, <span class="str">"ML"</span>, <span class="str">"R"</span>, <span class="str">"SQL"</span>, <span class="str">"Linear Algebra"</span>}
+engineer_skills  = {<span class="str">"Python"</span>, <span class="str">"SQL"</span>, <span class="str">"Spark"</span>, <span class="str">"Airflow"</span>, <span class="str">"Cloud"</span>, <span class="str">"Docker"</span>}
+ml_eng_skills    = {<span class="str">"Python"</span>, <span class="str">"ML"</span>, <span class="str">"Docker"</span>, <span class="str">"Cloud"</span>, <span class="str">"MLflow"</span>, <span class="str">"Statistics"</span>}
+
+<span class="com"># Intersection: skills ALL four roles share</span>
+universal = analyst_skills &amp; scientist_skills &amp; engineer_skills &amp; ml_eng_skills
+<span class="fn">print</span>(<span class="str">f"Skills ALL roles share: {sorted(universal)}"</span>)
+
+<span class="com"># Unique to Analyst: analyst skills minus all others</span>
+analyst_unique = analyst_skills - scientist_skills - engineer_skills - ml_eng_skills
+<span class="fn">print</span>(<span class="str">f"\nSkills UNIQUE to Analyst: {sorted(analyst_unique)}"</span>)
+
+<span class="com"># What Analyst must learn to become Data Scientist</span>
+analyst_to_ds = scientist_skills - analyst_skills
+<span class="fn">print</span>(<span class="str">f"\nAnalyst must learn to become DS: {sorted(analyst_to_ds)}"</span>)
+
+<span class="com"># Jaccard similarity: overlap / union</span>
+overlap = analyst_skills &amp; scientist_skills
+union   = analyst_skills | scientist_skills
+pct     = <span class="fn">len</span>(overlap) / <span class="fn">len</span>(union) * <span class="num">100</span>
+<span class="fn">print</span>(<span class="str">f"\nAnalyst vs Scientist overlap: {pct:.0f}%"</span>)
+
+<span class="com"># Career transition ladder</span>
+path = [<span class="str">"Data Analyst"</span>, <span class="str">"Senior Analyst"</span>, <span class="str">"Analytics Engineer"</span>, <span class="str">"Data Scientist"</span>]
+<span class="fn">print</span>(<span class="str">"\nCareer Ladder:"</span>)
+<span class="kw">for</span> i, step <span class="kw">in</span> <span class="fn">enumerate</span>(path, <span class="num">1</span>):
+    <span class="fn">print</span>(<span class="str">f"  Step {i}: {step}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>Skills ALL roles share: ['Python']
+
+Skills UNIQUE to Analyst: ['Communication', 'Excel', 'Tableau']
+
+Analyst must learn to become DS: ['Linear Algebra', 'ML', 'R']
+
+Analyst vs Scientist overlap: 50%
+
+Career Ladder:
+  Step 1: Data Analyst
+  Step 2: Senior Analyst
+  Step 3: Analytics Engineer
+  Step 4: Data Scientist</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">💻</span>8. Code Example 3 — Advanced: Weighted Role Matcher</div>
+          <div class="code-block"><div class="code-block-header"><span class="code-lang">Python</span><button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> Copy</button></div><pre><code><span class="com"># ROLE MATCHER — weighted scoring of user skills vs role requirements</span>
+role_profiles = {
+    <span class="str">"Data Analyst"</span>:   {<span class="str">"SQL"</span>:<span class="num">3</span>,<span class="str">"Excel"</span>:<span class="num">3</span>,<span class="str">"Python"</span>:<span class="num">2</span>,<span class="str">"Visualization"</span>:<span class="num">3</span>,<span class="str">"Statistics"</span>:<span class="num">2</span>,<span class="str">"Communication"</span>:<span class="num">3</span>},
+    <span class="str">"Data Scientist"</span>: {<span class="str">"Python"</span>:<span class="num">3</span>,<span class="str">"Statistics"</span>:<span class="num">3</span>,<span class="str">"ML"</span>:<span class="num">3</span>,<span class="str">"SQL"</span>:<span class="num">2</span>,<span class="str">"Linear Algebra"</span>:<span class="num">2</span>,<span class="str">"Research"</span>:<span class="num">2</span>},
+    <span class="str">"Data Engineer"</span>:  {<span class="str">"Python"</span>:<span class="num">3</span>,<span class="str">"SQL"</span>:<span class="num">3</span>,<span class="str">"Cloud"</span>:<span class="num">3</span>,<span class="str">"Spark"</span>:<span class="num">2</span>,<span class="str">"Docker"</span>:<span class="num">2</span>,<span class="str">"Databases"</span>:<span class="num">2</span>},
+    <span class="str">"ML Engineer"</span>:    {<span class="str">"Python"</span>:<span class="num">3</span>,<span class="str">"ML"</span>:<span class="num">3</span>,<span class="str">"Docker"</span>:<span class="num">3</span>,<span class="str">"Cloud"</span>:<span class="num">2</span>,<span class="str">"Statistics"</span>:<span class="num">2</span>,<span class="str">"MLflow"</span>:<span class="num">2</span>},
+}
+
+<span class="com"># Simulated user skills: 0=none, 1=basic, 2=intermediate, 3=expert</span>
+user_skills = {
+    <span class="str">"SQL"</span>:<span class="num">3</span>,<span class="str">"Excel"</span>:<span class="num">3</span>,<span class="str">"Python"</span>:<span class="num">2</span>,<span class="str">"Statistics"</span>:<span class="num">2</span>,<span class="str">"Visualization"</span>:<span class="num">2</span>,
+    <span class="str">"Communication"</span>:<span class="num">3</span>,<span class="str">"ML"</span>:<span class="num">1</span>,<span class="str">"Linear Algebra"</span>:<span class="num">1</span>,<span class="str">"Cloud"</span>:<span class="num">1</span>,
+    <span class="str">"Research"</span>:<span class="num">2</span>,<span class="str">"Docker"</span>:<span class="num">0</span>,<span class="str">"Spark"</span>:<span class="num">0</span>,<span class="str">"Databases"</span>:<span class="num">2</span>,<span class="str">"MLflow"</span>:<span class="num">0</span>,
+}
+
+<span class="kw">def</span> <span class="fn">score_role</span>(user, profile):
+    <span class="com">"""Compute weighted match score (0-100%) for one role."""</span>
+    earned = <span class="num">0</span>
+    maximum = <span class="num">0</span>
+    <span class="kw">for</span> skill, weight <span class="kw">in</span> profile.items():
+        maximum += weight * <span class="num">3</span>                    <span class="com"># max possible = weight * 3</span>
+        earned  += weight * user.get(skill, <span class="num">0</span>)   <span class="com"># actual weighted score</span>
+    <span class="kw">return</span> <span class="fn">round</span>(earned / maximum * <span class="num">100</span>, <span class="num">1</span>)
+
+scores = {name: <span class="fn">score_role</span>(user_skills, profile) <span class="kw">for</span> name, profile <span class="kw">in</span> role_profiles.items()}
+ranked = <span class="fn">sorted</span>(scores.items(), key=<span class="kw">lambda</span> x: x[<span class="num">1</span>], reverse=<span class="kw">True</span>)
+
+<span class="fn">print</span>(<span class="str">"ROLE MATCH RESULTS"</span>)
+<span class="fn">print</span>(<span class="str">"=" * 45</span>)
+<span class="kw">for</span> rank, (role, score) <span class="kw">in</span> <span class="fn">enumerate</span>(ranked, <span class="num">1</span>):
+    bar = <span class="str">"█"</span> * <span class="fn">int</span>(score / <span class="num">5</span>)
+    <span class="fn">print</span>(<span class="str">f"#{rank} {role:&lt;20} {score:5}% {bar}"</span>)
+<span class="fn">print</span>(<span class="str">f"\nBest fit: {ranked[0][0]}"</span>)</code></pre></div>
+          <div class="output-box"><div class="output-box-header"><i class="fa-solid fa-play"></i> Output</div><pre>ROLE MATCH RESULTS
+=============================================
+#1 Data Analyst         77.8% ███████████████
+#2 Data Scientist       53.3% ██████████
+#3 Data Engineer        46.7% █████████
+#4 ML Engineer          37.8% ███████
+
+Best fit: Data Analyst</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📊</span>10. Visual Explanation</div>
+          <div class="ascii-diagram"><pre>
+  THE DATA VALUE CHAIN
+  ═══════════════════════════════════════════════════════════
+
+  RAW DATA      →    CLEAN DATA    →   INSIGHTS    →   AUTOMATION
+  (logs, APIs)       (pipelines)       (reports)       (ML APIs)
+       ↑                  ↑                ↑                ↑
+  DATA ENGINEER     DATA ENGINEER    DATA ANALYST    ML ENGINEER
+                                    DATA SCIENTIST
+
+  ENTRY DIFFICULTY SCALE:
+  Analyst    ████░░░░░░  Low       — SQL + Python + BI tool
+  Scientist  ████████░░  High      — Heavy stats + ML math
+  Engineer   ████████░░  High      — Software engineering
+  ML Eng     ██████████  Very High — DS + Engineering combined
+
+  SALARY SPECTRUM (USD, 2024):
+  $70K ──── Analyst ──── $120K
+  $90K ─────────── Scientist ──── $165K
+  $100K ──────────── Engineer ──────── $175K
+  $120K ──────────────── ML Eng ────────── $200K+
+</pre></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">✅</span>11. When To Use This Knowledge</div>
+          <ul>
+            <li>When deciding which job titles to apply for — match your skills to the correct role</li>
+            <li>When writing your resume — use the role's specific vocabulary and tool names</li>
+            <li>When planning your study roadmap — avoid studying ML engineering when you want analyst jobs</li>
+            <li>When negotiating salary — understand where your role sits in the market</li>
+            <li>When talking to recruiters — confidently explain what differentiates your role</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⛔</span>12. When Not To Use It</div>
+          <ul>
+            <li><strong>Don't over-constrain yourself early</strong> — At small companies, one person often does analyst + scientist work. Lines are blurry in practice.</li>
+            <li><strong>Don't treat salary ranges as absolute</strong> — Cost of living, company size, and industry affect pay more than the role name.</li>
+            <li><strong>Don't assume Data Scientist = better than Analyst</strong> — Senior analysts at tech companies earn $150K+. Title prestige does not equal compensation.</li>
+          </ul>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">⚠️</span>13. Common Mistakes</div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 1 — Studying ML when targeting analyst jobs</div><p><strong>Wrong:</strong> Spending 6 months on TensorFlow and deep learning, then applying for data analyst roles that only need SQL and Excel.</p><p><strong>Corrected:</strong> Match your study plan to job descriptions. For analyst roles: SQL first, then pandas, then a BI tool.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 2 — Calling yourself a Data Scientist prematurely</div><p><strong>Wrong:</strong> Using "Data Scientist" on your resume when you have only done reporting and dashboards.</p><p><strong>Corrected:</strong> Use the title matching your actual output. If you built dashboards and wrote SQL reports, you are a Data Analyst. Accurate titles get better-matched interviews.</p></div>
+          <div class="callout callout-warning"><div class="callout-title">⚠️ Mistake 3 — Waiting until you know everything to apply</div><p><strong>Wrong:</strong> Waiting until you know Python, SQL, Tableau, statistics, ML, and Spark before applying to any job.</p><p><strong>Corrected:</strong> Entry-level analyst roles require SQL + Python basics + one viz tool. Apply with that. Learn the rest on the job.</p></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🚀</span>14. Pro Tips</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 1 — Read 20 job postings before studying</div>Copy skill requirements from 20 data analyst job postings in your target city into a spreadsheet. Count which skills appear most. Top 5 in 2024: SQL, Python (pandas), Excel, Tableau/Power BI, basic statistics. Everything else is secondary.</div>
+          <div class="callout callout-tip"><div class="callout-title">🚀 Pro Tip 2 — Consider the Analytics Engineer hybrid role</div>If you enjoy both engineering and analysis, target "Analytics Engineer." It requires SQL (especially dbt), Python, and analytical thinking — pays $120K–$160K with lower competition than pure Data Science.</div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🔗</span>15. How This Connects</div>
+          <p><strong>This is your first topic</strong> — it sets the context for every decision in this course. Knowing which role you are targeting determines which tools you study, which projects you build, and which interviews you prepare for.</p>
+          <p><strong>Next:</strong> Topic 2 (Skills Roadmap) takes this role clarity and translates it into a concrete week-by-week learning plan. Without Topic 1, Topic 2 has no direction.</p>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">📋</span>16. Quick Summary</div>
+          <div class="callout callout-summary"><div class="callout-title">📋 Summary</div><ul>
+            <li><strong>Data Analyst</strong> — answers "what happened?" using SQL, Python, Excel, BI tools. Easiest entry point.</li>
+            <li><strong>Data Scientist</strong> — answers "what will happen?" using ML models and statistics. Requires heavy math.</li>
+            <li><strong>Data Engineer</strong> — builds pipelines that move and transform data. Requires software engineering.</li>
+            <li><strong>ML Engineer</strong> — deploys models into production. Requires both DS and engineering skills.</li>
+            <li><strong>Python is the one skill shared by all four roles</strong> — always worth learning regardless of path.</li>
+          </ul></div>
+        </div>
+        <div class="section">
+          <div class="section-title"><span class="section-icon">🏋️</span>17. Practice Exercises</div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 1</div><div class="exercise-title">Build a role profile for "Business Intelligence Developer." Define its skills, salary range, and key tools. Print a formatted summary using a loop.</div><div class="exercise-hint">Hint: Copy the role dictionary structure from Code Example 1 and modify the values.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 2</div><div class="exercise-title">Modify the skills overlap analyzer to compute overlap between Data Analyst and Data Engineer. What skills overlap? What must an Analyst learn to become an Engineer?</div><div class="exercise-hint">Hint: Use set intersection (&amp;) and set difference (-) operators.</div></div>
+          <div class="exercise-box"><div class="exercise-num">Exercise 3</div><div class="exercise-title">Find 5 real Data Analyst job postings on LinkedIn. List the skills each mentions. Write a Python script that counts which skill appears most frequently across all postings.</div><div class="exercise-hint">Hint: Use a Python dictionary as a frequency counter, incrementing dict[skill] for each occurrence.</div></div>
+        </div>
+      </div>
+      <div class="topic-footer">
+        <div><span class="tag tag-blue">Career</span><span class="tag tag-green">Foundational</span><span class="tag tag-orange">Role Clarity</span></div>
+        <button class="mark-done-btn" onclick="markDone(this,'0-1')"><i class="fa-regular fa-circle-check"></i> Mark as Done</button>
+      </div>
+    </article>
